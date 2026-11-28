@@ -8,6 +8,26 @@ Auto-synced from Beacon changes merged into [`apps/beacon` in the `dialpad/desig
 
 <!-- BEACON_RELEASES_START -->
 
+<!-- beacon-change:7aa1ee8fa835514b4b9b03e70d24be1aa1348249 -->
+
+**Record which operator a missed shared-line call rang**
+
+Tidewater's generated shared-line calls named who answered, but for a missed call the plan recorded no one, even though the README says a missed call reached a person. So the call's journey said "a phone rang" without saying whose. Beacon's call row needs a person, so all 10 unanswered calls fell back to the center's first operator. One Ticket service operator showed as the receiver of 4 calls they never had.
+
+<span class="release-meta">[dialpad/design#515](https://github.com/dialpad/design/pull/515) · 27 November 2026</span>
+
+---
+
+<!-- beacon-change:091da72434f2e7b17303ac47b90c4a7ba99a9ee7 -->
+
+**Carry Tidewater call outcomes into Beacon contact-center rows**
+
+#513 loaded Tidewater's contact-center calls into Beacon but left out each answered call's outcome. The spec records have it (Engagement.outcome from the company's outcome list). This carries it into Beacon's rows the same way Aerolabs's rows hold it, so the contact-center History tab can show an outcome when it differs from a center's usual one.
+
+<span class="release-meta">[dialpad/design#514](https://github.com/dialpad/design/pull/514) · 27 November 2026</span>
+
+---
+
 <!-- beacon-change:ba2ce41e1e4796c90d0b6eca9ec5c90930773ede -->
 
 **Load Tidewater contact-center calls and sponsor voicemails into Beacon data**
@@ -68,6 +88,8 @@ Beacon now shows the calls and voicemail between Tidewater's partnership staff a
 
 ---
 
+:::details View older updates
+
 <!-- beacon-change:cd2972fbefee115e9cd8f1c1d0662d5580b48668 -->
 
 **Write Tidewater staff calls with sponsors as spec records**
@@ -87,8 +109,6 @@ This adds the reviewed sponsor and travel call pack to Tidewater's sports-club c
 <span class="release-meta">[dialpad/design#493](https://github.com/dialpad/design/pull/493) · 25 November 2026</span>
 
 ---
-
-:::details View older updates
 
 <!-- beacon-change:7334ea4334e0b4578d114dd5dc6830be3b5aa9e2 -->
 
