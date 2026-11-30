@@ -1126,6 +1126,52 @@ Every Monday. The week's Beacon changes, in plain English.
 
 <!-- BEACON_BRIEF_START -->
 
+### Week of 23–29 Nov 2026
+
+11 changes merged into Beacon this week: Record which operator a missed shared-line call rang; Carry Tidewater call outcomes into Beacon contact-center rows; Load Tidewater contact-center calls and sponsor voicemails into Beacon data; Write Tidewater contact-center line calls, sessions and engagements as spec records; Entry-problem calls as ticket transfers, a partnerships line, box office hours; Plan Tidewater shared-line calls in a dry run; Specify contact-center routing and call outcomes; Show Tidewater staff calls with sponsors in Beacon; Write Tidewater staff calls with sponsors as spec records; Plan Tidewater staff calls with sponsors in a dry run; DDT-2624, DDT-2635, DDT-2636, DDT-2637 start line, Recents, offline ring, scroll. The details below come directly from the merged monorepo PRs.
+
+#### What actually changed
+
+- **[Record which operator a missed shared-line call rang](https://github.com/dialpad/design/pull/515)** (dialpad/design#515). Tidewater's generated shared-line calls named who answered, but for a missed call the plan recorded no one, even though the README says a missed call reached a person. So the call's journey said "a phone rang" without saying whose. Beacon's call row needs a person, so all 10 unanswered calls fell back to the center's first operator. One Ticket service operator showed as the receiver of 4 calls they never had.
+- **[Carry Tidewater call outcomes into Beacon contact-center rows](https://github.com/dialpad/design/pull/514)** (dialpad/design#514). #513 loaded Tidewater's contact-center calls into Beacon but left out each answered call's outcome. The spec records have it (Engagement.outcome from the company's outcome list). This carries it into Beacon's rows the same way Aerolabs's rows hold it, so the contact-center History tab can show an outcome when it differs from a center's usual one.
+- **[Load Tidewater contact-center calls and sponsor voicemails into Beacon data](https://github.com/dialpad/design/pull/513)** (dialpad/design#513). Round 5 wrote Tidewater's shared-line calls as spec records (#512). This turns them into Beacon's contact-center rows, the same shape Aerolabs's contact centers use, and rebuilds Tidewater's committed data. No view changes in this PR. Beacon has no screen for a contact center's finished calls yet, so the user chose a real History tab as its own ticket, prototyped next.
+- **[Write Tidewater contact-center line calls, sessions and engagements as spec records](https://github.com/dialpad/design/pull/512)** (dialpad/design#512). Round 5's calls half planned Tidewater's shared-line calls in a dry run (#510, #511). This slice writes that plan as spec records, beside round 4's staff-line calls. Beacon rows don't change; showing these in Beacon is the next slice. Tidewater's build preview (as of 2026-11-09), before → after: Call 133 → 214, Conversation and ConversationSummary 104 → 185, Participant 272 → 424, ReadPosition 242 → 245 (staff legs only), Session 0 → 78, Engagement 0 → 68, CallJourneyEvent 0 → 169, Company 0 → 1. Every record passes checkCompanyRecords, every call and session ends before the run date, and two builds are byte-identical.
+- **[Entry-problem calls as ticket transfers, a partnerships line, box office hours](https://github.com/dialpad/design/pull/511)** (dialpad/design#511). This applies the user's answers to the "three small gaps" review on top of the merged shared-line call plan (#510).
+- **[Plan Tidewater shared-line calls in a dry run](https://github.com/dialpad/design/pull/510)** (dialpad/design#510). Round 5 gives Tidewater its shared lines, the numbers a team answers together. This is the first slice of the calls half. It brings in the content pack the user approved on 2026-11-25 and plans the calls in a dry run. Nothing is written yet.
+- **[Specify contact-center routing and call outcomes](https://github.com/dialpad/design/pull/503)** (dialpad/design#503). The first slice of contact-center operations. Until now the spec didn't say how a contact center rings its operators, how long callers may wait, or what an operator records when a call ends. Round 5 generates calls on Tidewater's contact centers, so these fields have to exist first. Most centers use a queued mode. The limits are README facts and aren't checked, because agents are role assignments. The planned routing field on the phone line is removed. - **Queue settings, on the contact center:** wrap-up time, longest wait, and a service level (percent answered within a number of seconds). Queue depth, recording, surveys, callback, overflow and alerts stay planned. - **Call outcomes (dispositions):** - The company has one canonical list. A contact center may hold its own additions; the admin permission for that is planned, and so is an office-level list. - A center's addition never re...
+- **[Show Tidewater staff calls with sponsors in Beacon](https://github.com/dialpad/design/pull/495)** (dialpad/design#495). Beacon now shows the calls and voicemail between Tidewater's partnership staff and their sponsors that #494 writes as spec records. **One fix that also touches Aerolabs.** When Beacon loaded a voicemail, it set the conversation's last activity to the voicemail's time, even when later calls existed. That sorted the conversation too far back in Recents. It now only moves last activity forward. Aerolabs' data is unchanged. Only how one conversation sorts changes: the default user Talia Tran's conversation with Akira Nakamura, whose voicemail is from Oct 8 with later activity on Nov 5, now sits first in Recents after a reload.
+- **[Write Tidewater staff calls with sponsors as spec records](https://github.com/dialpad/design/pull/494)** (dialpad/design#494). Tidewater's spec output now includes the sponsor calls that #493 plans. These are calls between partnership staff and sponsor contacts on each staff member's own direct line. Every record is graded and passes the company record rules from #491.
+- **[Plan Tidewater staff calls with sponsors in a dry run](https://github.com/dialpad/design/pull/493)** (dialpad/design#493). This adds the reviewed sponsor and travel call pack to Tidewater's sports-club content, and a planner that turns it into a month of calls between partnership staff and their sponsors on each staff member's own direct line. A dry run prints the plan; it writes no spec records, bundle files or Beacon rows.
+- **[DDT-2624, DDT-2635, DDT-2636, DDT-2637 start line, Recents, offline ring, scroll](https://github.com/dialpad/design/pull/490)** (dialpad/design#490). A direct conversation in Beacon now opens with "This is the start of your conversation with X." instead of "This is a private conversation between X and you." A conversation between two people exists before either says anything, so its top reads as a starting point. Reviewing that line turned up four more things, fixed here one commit each:
+
+#### The bigger shift
+
+This was a focused week with 11 merged Beacon changes. No broader pattern is claimed beyond those source records.
+
+#### Where things are still messy
+
+No unresolved issue was explicitly documented in this week's merged Beacon changes.
+
+#### What's coming next
+
+- The contact-center History tab builds on this, and its live review uses Tidewater's outcomes. - **History tab** (its own ticket): each center lists its finished calls, rows that show only what differs, and a detail pane. The mock is with the user. - **Publish:** erase and republish Tidewater with the round 5 calls, on its own command page. - **Beacon slice:** show contact-center queue and workspace calls, the partnerships line's voicemails and transfer legs. It also attaches the four direct-line sponsor voicemail wordings to round 4's calls. - **Publish:** erase and republish Tidewater with sessions and engagements, on its own command page. - Round 5-1c writes the shared-line calls, sessions and engagements as spec records, and places the six sponsor voicemails. - **With the user (small card):** which office main line is the partnerships team inbox, wording for two more entry-problem reasons, and line hours. Until then, the entry-problem call plans only "tickets not showing", and the two partnerships main-line voicemails aren't placed. - **5-1c** writes these calls, sessions and engagements as spec records, and places the voicemails. - Erase and republish Tidewater to the test database with these rows. - Known gap, left for later: Beacon counts a declined call from the other person as unread, but the spec doesn't. No current data has one. - Show these calls and voicemail in Beacon, then republish Tidewater. - Open question: whether answering a later call from the same customer counts as reading an earlier voicemail. - Turn the planned calls into conversation, call and voicemail records, then show them in Beacon and publish them. - Open questions: where travel vendors come from, whether a customer may cancel a call on a staff line, and American spelling in the pack text.
+
+#### Try this
+
+Open the changed Beacon area and compare it with the linked merged PR before using it in a prototype.
+
+#### Quick notes
+
+- Source: merged commits and pull requests touching `apps/beacon` in `dialpad/design`.
+- Window: Monday 00:00 through Sunday 23:59 UTC.
+- A migration is reported as a migration, not as a new product release.
+
+#### One thing to remember
+
+The week's Beacon record is Record which operator a missed shared-line call rang, Carry Tidewater call outcomes into Beacon contact-center rows, Load Tidewater contact-center calls and sponsor voicemails into Beacon data, Write Tidewater contact-center line calls, sessions and engagements as spec records, Entry-problem calls as ticket transfers, a partnerships line, box office hours, Plan Tidewater shared-line calls in a dry run, Specify contact-center routing and call outcomes, Show Tidewater staff calls with sponsors in Beacon, Write Tidewater staff calls with sponsors as spec records, Plan Tidewater staff calls with sponsors in a dry run, DDT-2624, DDT-2635, DDT-2636, DDT-2637 start line, Recents, offline ring, scroll.
+
+---
+
 ### Week of 16–22 Nov 2026
 
 7 changes merged into Beacon this week: Remove six functions nothing calls; Grow the Tidewater chat with direct chats and call talk; Coworker calls in direct conversations; Open Tidewater as Mara Kettering; Show Tidewater chat in Beacon from its data model records; Check conversation records and emit Tidewater chat as spec records; Add the Tidewater chat pack, catalog and dry run with recorded Jev choices. The details below come directly from the merged monorepo PRs.
@@ -1269,7 +1315,7 @@ From `apps/beacon`, run `pnpm dev:beacon`, open `#random` with `?dev=true`, type
 
 The week's Beacon record is Add @here and @channel group mentions to channels, Rebuild the Aerolabs bundle at a pinned clock and retire the customer text owner, Add --as-of to mock:world and mark alert-event and integration tables as kept, empty, Add customer texts to generated Aerolabs contact centers, Filter Inbox mentions by projection counts and seed voicemail avatars from the caller, Read offices live from Firestore through the existing controller, Add scores, sentiment and notes to generated contact-center calls, Show mentions older than the loaded feed window and land Jump to latest at the bottom, Add a legacy-capture audit that lists legacy seed documents the generator lacks, Offer Mark thread read on the Inbox thread detail, Perf(world-engine, beacon): DDT-2404 cut the 30-day Aerolabs build from 27 to under 2 minutes with identical output, Match the conversation header avatar size to the feed avatar, Keep the call bar clear of the sidebar and composer, Show archived state on the channel profile and fold archive notices, Hide archived channels from the sidebar, Replace the legacy calling bar with callbarkit, Let channel members archive and org admins manage public channels.
 
----
+:::details View November 2026
 
 ### Week of 26 Oct–1 Nov 2026
 
@@ -2479,6 +2525,8 @@ Collapse your right panel right now and watch the feed expand. If you're working
 #### One thing to remember
 
 Less hunting for context means more time actually designing.
+
+:::
 
 :::
 
