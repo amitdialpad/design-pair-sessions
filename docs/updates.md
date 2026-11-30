@@ -8,6 +8,36 @@ Auto-synced from Beacon changes merged into [`apps/beacon` in the `dialpad/desig
 
 <!-- BEACON_RELEASES_START -->
 
+<!-- beacon-change:ed6732fe1717ebd38031abb78c2bf20c03b80abd -->
+
+**Contact-center History tab lists each center's finished calls**
+
+A contact center's History tab was a placeholder, so finished calls showed nowhere: the queue lists only waiting calls, and people's histories hide contact-center calls on purpose. This builds the tab to the design you approved on the shaping cards, with the changes from your live review.
+
+<span class="release-meta">[dialpad/design#516](https://github.com/dialpad/design/pull/516) · 30 November 2026</span>
+
+---
+
+<!-- beacon-change:114fc196bdb6c16c95d7a3c21dfb3f52c766927e -->
+
+**Perf(beacon, world-firestore): DDT-2681 count a published company's tree per collection instead of walking it**
+
+A round publish counts every document under a company three times: in the plan, before erase and after erase. The count walked the database one call at a time, one call per document and per collection, so on Tidewater's real tree it took 10 to 30 minutes each time. Only the after-erase check guards correctness; the other two are for the person reading the plan.
+
+<span class="release-meta">[dialpad/design#518](https://github.com/dialpad/design/pull/518) · 30 November 2026</span>
+
+---
+
+<!-- beacon-change:04968ecd81029f73d44fddf5efab8d399c66d5eb -->
+
+**Record how a customer session started (Session origin)**
+
+A customer session on a shared line starts in one of two ways: the customer reached the line directly, or a staff member passed them in from their own line. The spec didn't record which. The only trace was a parentCall on the session's first call, so a screen had to follow that link to say "Transferred from". The README listed Session.origin as planned.
+
+<span class="release-meta">[dialpad/design#517](https://github.com/dialpad/design/pull/517) · 30 November 2026</span>
+
+---
+
 <!-- beacon-change:7aa1ee8fa835514b4b9b03e70d24be1aa1348249 -->
 
 **Record which operator a missed shared-line call rang**
@@ -58,6 +88,8 @@ This applies the user's answers to the "three small gaps" review on top of the m
 
 ---
 
+:::details View older updates
+
 <!-- beacon-change:74c8f5828d2db33964b4aa3daf1f5d6db3db1138 -->
 
 **Plan Tidewater shared-line calls in a dry run**
@@ -87,8 +119,6 @@ Beacon now shows the calls and voicemail between Tidewater's partnership staff a
 <span class="release-meta">[dialpad/design#495](https://github.com/dialpad/design/pull/495) · 25 November 2026</span>
 
 ---
-
-:::details View older updates
 
 <!-- beacon-change:cd2972fbefee115e9cd8f1c1d0662d5580b48668 -->
 
