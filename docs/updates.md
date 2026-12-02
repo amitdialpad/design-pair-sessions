@@ -8,6 +8,26 @@ Auto-synced from Beacon changes merged into [`apps/beacon` in the `dialpad/desig
 
 <!-- BEACON_RELEASES_START -->
 
+<!-- beacon-change:062160fe8ea354deb2f11f56a61586d90d16ff1b -->
+
+**Write Tidewater's shared texts and team inbox as spec records**
+
+Tidewater's two shared text lines now have real spec records, written from the text plan that #524 added. Contact centers gain their team-inbox state: who has seen each item, who listened to each voicemail, and who has each item. The new records grade clean against the shared-line rules from #522.
+
+<span class="release-meta">[dialpad/design#525](https://github.com/dialpad/design/pull/525) · 2 December 2026</span>
+
+---
+
+<!-- beacon-change:3c6611bfd89cfc61abf5a4c0b9b77c46738c9761 -->
+
+**Plan Tidewater's shared-line texts, deliveries and inbox state in a dry run**
+
+The generator can now plan customer texts on Tidewater's two shared text lines, Ticket sales and Ticket service. It plans each text's delivery and the team inbox's seen and handling state, and a dry run prints the plan. No records, Beacon rows or cloud writes yet; those are the next slices.
+
+<span class="release-meta">[dialpad/design#524](https://github.com/dialpad/design/pull/524) · 1 December 2026</span>
+
+---
+
 <!-- beacon-change:ed6732fe1717ebd38031abb78c2bf20c03b80abd -->
 
 **Contact-center History tab lists each center's finished calls**
@@ -68,6 +88,8 @@ Round 5 wrote Tidewater's shared-line calls as spec records (#512). This turns t
 
 ---
 
+:::details View older updates
+
 <!-- beacon-change:39b19b3a7115b74cd67c28f3ef9f691d7abc3635 -->
 
 **Write Tidewater contact-center line calls, sessions and engagements as spec records**
@@ -87,8 +109,6 @@ This applies the user's answers to the "three small gaps" review on top of the m
 <span class="release-meta">[dialpad/design#511](https://github.com/dialpad/design/pull/511) · 26 November 2026</span>
 
 ---
-
-:::details View older updates
 
 <!-- beacon-change:74c8f5828d2db33964b4aa3daf1f5d6db3db1138 -->
 
