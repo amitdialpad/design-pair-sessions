@@ -2697,5 +2697,5 @@ How security and technical leaders can scope and bound coding agent risk: AI-spe
 
 :::
 
-*Updated November 30, 2026*
+*Updated December 2, 2026*
 <!-- CLAUDE_FEED_END -->
