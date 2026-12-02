@@ -1,6 +1,6 @@
 {
   "repo": "dialpad/design",
-  "generated": "2026-11-20T17:24:00.803479+00:00",
+  "generated": "2026-12-02T06:14:53.207785+00:00",
   "files": [
     {
       "path": ".agents/skills/branch-prune/SKILL.md",
@@ -216,11 +216,11 @@
     },
     {
       "path": "apps/beacon/.agents/resources/rules/dialtone-cli.md",
-      "sha": "2159aa941198b88a0b3c9559dc3e59108f69743a"
+      "sha": "48f0ca3474af163eeaf1f3a7d73af644d32c119f"
     },
     {
       "path": "apps/beacon/.agents/resources/rules/dialtone.md",
-      "sha": "cfccc3640c522cec1fe05e069da10c54f775a2b3"
+      "sha": "8e1c88fac464290b6fff3b531eb24fb7e6e53ac9"
     },
     {
       "path": "apps/beacon/.agents/resources/rules/documentation.md",
@@ -272,7 +272,7 @@
     },
     {
       "path": "apps/beacon/.agents/resources/rules/primitive-triad.md",
-      "sha": "24fc20a0af35360fa3477babb078935ca2740d5a"
+      "sha": "9551d211a43e58a18a33a38587855b28e0309c3e"
     },
     {
       "path": "apps/beacon/.agents/resources/rules/reactivity.md",
@@ -292,7 +292,7 @@
     },
     {
       "path": "apps/beacon/.agents/resources/rules/theme.md",
-      "sha": "dda6ae3fef40f4acc7ea2523e778375705886d5a"
+      "sha": "ca6b392e0ca133c61129f564c5a27cae6228b809"
     },
     {
       "path": "apps/beacon/.agents/resources/rules/typescript.md",
@@ -304,7 +304,7 @@
     },
     {
       "path": "apps/beacon/.agents/resources/rules/vue-components.md",
-      "sha": "2aa013a07a4180e58dfc7bdf6aec4dacaf00fce7"
+      "sha": "7994f51e35906fbe340ab56013dedf906b1ddfc1"
     },
     {
       "path": "apps/beacon/.agents/resources/rules/workflow-security.md",
@@ -356,7 +356,7 @@
     },
     {
       "path": "apps/beacon/.agents/skills/dialpad-design/SKILL.md",
-      "sha": "3cf5fa15446e72549cfd570e00d3d2623a981b3a"
+      "sha": "1650e01093d3168dd94d0398b9ee3f6d39c0e7a3"
     },
     {
       "path": "apps/beacon/.agents/skills/dialtone-usage.local.md",
@@ -660,7 +660,7 @@
     },
     {
       "path": "apps/beacon/.claude/agents/pr-review/code-reviewer.md",
-      "sha": "3b0cd8ae39b5eafb8354c8c98a7ec9633248c167"
+      "sha": "5eec46c9e4e1f541f0e4039c3555de9200b4439c"
     },
     {
       "path": "apps/beacon/.claude/agents/pr-review/code-simplifier.md",
@@ -668,7 +668,7 @@
     },
     {
       "path": "apps/beacon/.claude/agents/pr-review/comment-analyzer.md",
-      "sha": "0e8c7e62a5c22dabb14d0037fbfa4d4f634df665"
+      "sha": "b449d681f0d1fc4daf2b3ce3f7b2224556db0b45"
     },
     {
       "path": "apps/beacon/.claude/agents/pr-review/silent-failure-hunter.md",

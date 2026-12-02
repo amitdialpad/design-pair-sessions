@@ -6,6 +6,21 @@ claim that a new feature has shipped. Use `skill-search` for the current invento
 
 The [toolkit guide](/toolkit) and [prototyping guide](/prototyping) explain how to use them.
 
+## 2026-12-02
+
+### Modified
+
+- `apps/beacon/.agents/resources/rules/dialtone-cli.md`
+- `apps/beacon/.agents/resources/rules/dialtone.md`
+- `apps/beacon/.agents/resources/rules/primitive-triad.md`
+- `apps/beacon/.agents/resources/rules/theme.md`
+- `apps/beacon/.agents/resources/rules/vue-components.md`
+- `apps/beacon/.agents/skills/dialpad-design/SKILL.md`
+- `apps/beacon/.claude/agents/pr-review/code-reviewer.md`
+- `apps/beacon/.claude/agents/pr-review/comment-analyzer.md`
+
+---
+
 ## 2026-11-20
 
 ### Modified
