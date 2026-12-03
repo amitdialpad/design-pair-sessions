@@ -2653,11 +2653,29 @@ Less hunting for context means more time actually designing.
 Latest announcements from Anthropic.
 
 <!-- CLAUDE_FEED_START -->
+**[Run Claude on premises via AWS AI Factories](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories)**<br><small>Dec 2, 2026 · Product updates</small>
+
+Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.
+
+---
+
+**[New ways to build with Claude on AWS](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)**<br><small>Dec 2, 2026 · Enterprise announcements</small>
+
+Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give AWS customers new options for where Claude runs and who operates it.
+
+---
+
+**[Claude Managed Agents for Amazon Bedrock is now available in public preview](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock)**<br><small>Dec 2, 2026 · Product updates</small>
+
+Teams can build and deploy agents with Claude under the AWS governance controls they already use with Claude Managed Agents for Amazon Bedrock.
+
+---
+
 **[Claude projects are now in beta on Team and Enterprise plans](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)**<br><small>Nov 30, 2026 · Product updates</small>
 
 Claude projects are in beta on Team and Enterprise plans, so members can run bigger projects with Claude, from research and documents to code.
 
----
+:::details View past updates
 
 **[Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)**<br><small>Nov 30, 2026 · Product updates</small>
 
@@ -2675,7 +2693,7 @@ How we used the existing Messages API to verify the new one, with teams of Claud
 
 Skills over MCP is in public beta in Claude, so MCP servers can ship skills alongside their tools. Tasks and Elicitation are now generally available, and File Uploads is rolling out soon.
 
-:::details View past updates
+---
 
 **[Turn artifacts into Mac and Windows apps](https://claude.com/resources/articles/install-as-app)**<br><small>Nov 24, 2026 · Product updates</small>
 
@@ -2687,25 +2705,7 @@ Open the artifacts you use every day like any other app, and let them do more on
 
 Enterprise Frontier Safeguards is now in public beta, providing detection of sophisticated misuse while remaining compatible with zero data retention.
 
----
-
-**[KPMG's Todd Lohr on AI when your data is also your clients' data](https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data)**<br><small>Nov 23, 2026 · Perspectives</small>
-
-Adopting frontier AI and building safeguards at the same time, and what that means for a firm that holds its clients' most sensitive data.
-
----
-
-**[Introducing Claude Ship](https://claude.com/resources/articles/introducing-claude-ship)**<br><small>Nov 23, 2026 · Product updates</small>
-
-Open a pull request and get back to building. Claude can now review pull requests, fix them, and approve the ones that a team's policy allows.
-
----
-
-**[The enterprise guide to securing coding agents](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents)**<br><small>Nov 23, 2026 · Best practices</small>
-
-How security and technical leaders can scope and bound coding agent risk: AI-specific risks, Claude Code’s layered defenses, and centrally enforced policy.
-
 :::
 
-*Updated December 2, 2026*
+*Updated December 3, 2026*
 <!-- CLAUDE_FEED_END -->
