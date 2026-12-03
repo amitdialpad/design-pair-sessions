@@ -8,6 +8,16 @@ Auto-synced from Beacon changes merged into [`apps/beacon` in the `dialpad/desig
 
 <!-- BEACON_RELEASES_START -->
 
+<!-- beacon-change:555cdc8bea23103fe4ab82832aa9772ea7a3f292 -->
+
+**Bring shared-line text records into Beacon and fix center voicemail access**
+
+The text sessions, seen records and handling records that #525 added to Tidewater's spec records now reach Beacon. Nothing on screen reads them yet; the screens come in the next PR. This one also fixes which contact-center voicemails load. Before, only people with an active membership got them, so an admin opening a center's History saw no voicemails. The rule now lives in one place, contactCenterAccess.ts, used by both the list and the voicem
+
+<span class="release-meta">[dialpad/design#527](https://github.com/dialpad/design/pull/527) · 2 December 2026</span>
+
+---
+
 <!-- beacon-change:062160fe8ea354deb2f11f56a61586d90d16ff1b -->
 
 **Write Tidewater's shared texts and team inbox as spec records**
@@ -78,6 +88,8 @@ Tidewater's generated shared-line calls named who answered, but for a missed cal
 
 ---
 
+:::details View older updates
+
 <!-- beacon-change:ba2ce41e1e4796c90d0b6eca9ec5c90930773ede -->
 
 **Load Tidewater contact-center calls and sponsor voicemails into Beacon data**
@@ -87,8 +99,6 @@ Round 5 wrote Tidewater's shared-line calls as spec records (#512). This turns t
 <span class="release-meta">[dialpad/design#513](https://github.com/dialpad/design/pull/513) · 26 November 2026</span>
 
 ---
-
-:::details View older updates
 
 <!-- beacon-change:39b19b3a7115b74cd67c28f3ef9f691d7abc3635 -->
 
