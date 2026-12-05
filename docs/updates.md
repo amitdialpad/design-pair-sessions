@@ -8,6 +8,16 @@ Auto-synced from Beacon changes merged into [`apps/beacon` in the `dialpad/desig
 
 <!-- BEACON_RELEASES_START -->
 
+<!-- beacon-change:433a032a18cd024009b19c5bc0ba0b99aad70ef4 -->
+
+**Show shared-line texts, team unread, and My and All conversations in Contact Centers**
+
+#527 brought Tidewater's text sessions and team read and handling records into Beacon. This PR shows them. Records change in two places only: marking things read, and the conversation header's Call button, which saves a call record (as calling from a hovercard does).
+
+<span class="release-meta">[dialpad/design#535](https://github.com/dialpad/design/pull/535) · 5 December 2026</span>
+
+---
+
 <!-- beacon-change:555cdc8bea23103fe4ab82832aa9772ea7a3f292 -->
 
 **Bring shared-line text records into Beacon and fix center voicemail access**
@@ -78,6 +88,8 @@ Tidewater's generated shared-line calls named who answered, but for a missed cal
 
 ---
 
+:::details View older updates
+
 <!-- beacon-change:091da72434f2e7b17303ac47b90c4a7ba99a9ee7 -->
 
 **Carry Tidewater call outcomes into Beacon contact-center rows**
@@ -87,8 +99,6 @@ Tidewater's generated shared-line calls named who answered, but for a missed cal
 <span class="release-meta">[dialpad/design#514](https://github.com/dialpad/design/pull/514) · 27 November 2026</span>
 
 ---
-
-:::details View older updates
 
 <!-- beacon-change:ba2ce41e1e4796c90d0b6eca9ec5c90930773ede -->
 
