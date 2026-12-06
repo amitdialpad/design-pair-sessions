@@ -2717,5 +2717,5 @@ Skills over MCP is in public beta in Claude, so MCP servers can ship skills alon
 
 :::
 
-*Updated December 5, 2026*
+*Updated December 6, 2026*
 <!-- CLAUDE_FEED_END -->
