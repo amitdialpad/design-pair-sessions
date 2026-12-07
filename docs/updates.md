@@ -2707,13 +2707,19 @@ Less hunting for context means more time actually designing.
 Latest announcements from Anthropic.
 
 <!-- CLAUDE_FEED_START -->
+**[How Anthropic's engineers turn ideas into AI agents](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)**<br><small>Dec 7, 2026 · Best practices</small>
+
+The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.
+
+---
+
 **[Containing AI agents with honeytokens](https://www.anthropic.com/research/honeytokens)**<br><small>Dec 3, 2026 · Insights</small>
 
 We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.
 
 ---
 
-**[Understanding the business value of Claude Code](https://claude.com/resources/articles/understanding-the-business-value-of-claude-code)**<br><small>Dec 3, 2026 · Blog</small>
+**[Understanding the business value of Claude Code](https://claude.com/resources/articles/understanding-the-business-value-of-claude-code)**<br><small>Dec 3, 2026 · Insights</small>
 
 Learn how four organizations measure the value of Claude Code across the software development lifecycle, with findings on time savings, delivery, and code modernization.
 
@@ -2723,13 +2729,13 @@ Learn how four organizations measure the value of Claude Code across the softwar
 
 Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.
 
----
+:::details View past updates
 
 **[New ways to build with Claude on AWS](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)**<br><small>Dec 2, 2026 · Enterprise announcements</small>
 
 Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give AWS customers new options for where Claude runs and who operates it.
 
-:::details View past updates
+---
 
 **[Claude Managed Agents for Amazon Bedrock is now available in public preview](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock)**<br><small>Dec 2, 2026 · Product updates</small>
 
@@ -2753,13 +2759,7 @@ Verified public sector security teams can now use Claude Mythos 5.2, Opus 5.5, a
 
 How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.
 
----
-
-**[MCP servers can now ship skills, run tasks, and more with Claude](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more)**<br><small>Nov 24, 2026 · Product updates</small>
-
-Skills over MCP is in public beta in Claude, so MCP servers can ship skills alongside their tools. Tasks and Elicitation are now generally available, and File Uploads is rolling out soon.
-
 :::
 
-*Updated December 6, 2026*
+*Updated December 7, 2026*
 <!-- CLAUDE_FEED_END -->
