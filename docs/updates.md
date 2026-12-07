@@ -1196,6 +1196,48 @@ Every Monday. The week's Beacon changes, in plain English.
 
 <!-- BEACON_BRIEF_START -->
 
+### Week of 30 Nov–6 Dec 2026
+
+7 changes merged into Beacon this week: Show shared-line texts, team unread, and My and All conversations in Contact Centers; Bring shared-line text records into Beacon and fix center voicemail access; Write Tidewater's shared texts and team inbox as spec records; Plan Tidewater's shared-line texts, deliveries and inbox state in a dry run; Contact-center History tab lists each center's finished calls; Perf(beacon, world-firestore): DDT-2681 count a published company's tree per collection instead of walking it; Record how a customer session started (Session origin). The details below come directly from the merged monorepo PRs.
+
+#### What actually changed
+
+- **[Show shared-line texts, team unread, and My and All conversations in Contact Centers](https://github.com/dialpad/design/pull/535)** (dialpad/design#535). #527 brought Tidewater's text sessions and team read and handling records into Beacon. This PR shows them. Records change in two places only: marking things read, and the conversation header's Call button, which saves a call record (as calling from a hovercard does). ### Measured against the design
+- **[Bring shared-line text records into Beacon and fix center voicemail access](https://github.com/dialpad/design/pull/527)** (dialpad/design#527). The text sessions, seen records and handling records that #525 added to Tidewater's spec records now reach Beacon. Nothing on screen reads them yet; the screens come in the next PR. This one also fixes which contact-center voicemails load. Before, only people with an active membership got them, so an admin opening a center's History saw no voicemails. The rule now lives in one place, contactCenterAccess.ts, used by both the list and the voicemail loader. - **Seed census.** The contact-center-inbox family is marked deferred to the screens PR, like contactNotes: seeded, with no reader yet.
+- **[Write Tidewater's shared texts and team inbox as spec records](https://github.com/dialpad/design/pull/525)** (dialpad/design#525). Tidewater's two shared text lines now have real spec records, written from the text plan that #524 added. Contact centers gain their team-inbox state: who has seen each item, who listened to each voicemail, and who has each item. The new records grade clean against the shared-line rules from #522.
+- **[Plan Tidewater's shared-line texts, deliveries and inbox state in a dry run](https://github.com/dialpad/design/pull/524)** (dialpad/design#524). The generator can now plan customer texts on Tidewater's two shared text lines, Ticket sales and Ticket service. It plans each text's delivery and the team inbox's seen and handling state, and a dry run prints the plan. No records, Beacon rows or cloud writes yet; those are the next slices.
+- **[Contact-center History tab lists each center's finished calls](https://github.com/dialpad/design/pull/516)** (dialpad/design#516). A contact center's History tab was a placeholder, so finished calls showed nowhere: the queue lists only waiting calls, and people's histories hide contact-center calls on purpose. This builds the tab to the design you approved on the shaping cards, with the changes from your live review.
+- **[Perf(beacon, world-firestore): DDT-2681 count a published company's tree per collection instead of walking it](https://github.com/dialpad/design/pull/518)** (dialpad/design#518). A round publish counts every document under a company three times: in the plan, before erase and after erase. The count walked the database one call at a time, one call per document and per collection, so on Tidewater's real tree it took 10 to 30 minutes each time. Only the after-erase check guards correctness; the other two are for the person reading the plan.
+- **[Record how a customer session started (Session origin)](https://github.com/dialpad/design/pull/517)** (dialpad/design#517). A customer session on a shared line starts in one of two ways: the customer reached the line directly, or a staff member passed them in from their own line. The spec didn't record which. The only trace was a parentCall on the session's first call, so a screen had to follow that link to say "Transferred from". The README listed Session.origin as planned.
+
+#### The bigger shift
+
+This was a focused week with 7 merged Beacon changes. No broader pattern is claimed beyond those source records.
+
+#### Where things are still messy
+
+No unresolved issue was explicitly documented in this week's merged Beacon changes.
+
+#### What's coming next
+
+- Publish slice: erase and republish Tidewater with these records, with its own exact-command approval. - Follow-up tickets exist for call summaries from transcripts, transfers and bot lines, and customer profile data. - Screens PR: History texts, team unread, and the Conversations tab. - Publish slice: erase and republish Tidewater, with its own exact-command approval. - Beacon slice: the agent Conversations tab, texts in History, and team unread counts. - Publish slice: erase and republish Tidewater, with its own exact-command approval. - 5-2c writes the records from this plan and runs them through the #522 rules. - The round 5 publish of Tidewater, as its own step with its own approval.
+
+#### Try this
+
+Click Contact Centers in the sidebar. You stay on the page with the Contact Centers tab selected, and each center shows its unread count at the row's right edge (Partnerships has none).
+
+#### Quick notes
+
+- Source: merged commits and pull requests touching `apps/beacon` in `dialpad/design`.
+- Window: Monday 00:00 through Sunday 23:59 UTC.
+- A migration is reported as a migration, not as a new product release.
+
+#### One thing to remember
+
+The week's Beacon record is Show shared-line texts, team unread, and My and All conversations in Contact Centers, Bring shared-line text records into Beacon and fix center voicemail access, Write Tidewater's shared texts and team inbox as spec records, Plan Tidewater's shared-line texts, deliveries and inbox state in a dry run, Contact-center History tab lists each center's finished calls, Perf(beacon, world-firestore): DDT-2681 count a published company's tree per collection instead of walking it, Record how a customer session started (Session origin).
+
+---
+
 ### Week of 23–29 Nov 2026
 
 11 changes merged into Beacon this week: Record which operator a missed shared-line call rang; Carry Tidewater call outcomes into Beacon contact-center rows; Load Tidewater contact-center calls and sponsor voicemails into Beacon data; Write Tidewater contact-center line calls, sessions and engagements as spec records; Entry-problem calls as ticket transfers, a partnerships line, box office hours; Plan Tidewater shared-line calls in a dry run; Specify contact-center routing and call outcomes; Show Tidewater staff calls with sponsors in Beacon; Write Tidewater staff calls with sponsors as spec records; Plan Tidewater staff calls with sponsors in a dry run; DDT-2624, DDT-2635, DDT-2636, DDT-2637 start line, Recents, offline ring, scroll. The details below come directly from the merged monorepo PRs.
@@ -1333,7 +1375,7 @@ From `apps/beacon`, run `pnpm exec vitest run mock-engine/cli/generatedCompanyRe
 
 The week's Beacon record is Move both callbars to callbarkit 3.0.0-next.3, Give the Settings lists one shared table layout with a docked header, Add Groups and Phone Numbers tables to Settings, Give Tidewater regions, department groups and memberships, Name the round checker and row check for every round, Give Tidewater phone numbers, contact centers and customers, Publish a round's rows and spec records one gated step at a time, Offer Tidewater's Firebase twin, Require --company for real publish writes, Publish a named company, including a people-only one, Restore inbox jump to conversation, DDT-2577, DDT-2578 tidy the data model spec and add the Company record, Run the meeting room controls on the callbarkit bar, DDT-2562, DDT-2564 add built-in roles as data and the cancelled-call pointer, Add Tidewater Gulls, a people-only company from the spec, Adopt callbarkit 3.0.0-next.2 in the call bar.
 
----
+:::details View November 2026
 
 ### Week of 2–8 Nov 2026
 
@@ -2595,6 +2637,8 @@ Collapse your right panel right now and watch the feed expand. If you're working
 #### One thing to remember
 
 Less hunting for context means more time actually designing.
+
+:::
 
 :::
 
