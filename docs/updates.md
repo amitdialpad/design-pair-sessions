@@ -2707,11 +2707,29 @@ Less hunting for context means more time actually designing.
 Latest announcements from Anthropic.
 
 <!-- CLAUDE_FEED_START -->
+**[Workload Authorization Grant: an open standard for secure agent access](https://claude.com/resources/articles/workload-authorization-grant)**<br><small>Dec 8, 2026 · Product updates</small>
+
+WAG is an open standard built on OAuth that gives each agent its own traceable identity and scoped access to tools and systems.
+
+---
+
+**[Bringing QuickBooks Financial Platform into Claude](https://claude.com/resources/articles/intuit-quickbooks-in-claude)**<br><small>Dec 8, 2026 · Product updates</small>
+
+Meet your AI thinking partner. Tackle complex problems, analyze data, write code, and collaborate on challenging projects.
+
+---
+
+**[Claude Tag is now generally available in Slack](https://claude.com/resources/articles/claude-tag-generally-available-in-slack)**<br><small>Dec 8, 2026 · Product updates</small>
+
+Claude Tag is now generally available in Slack, so teams can hand Claude work in a thread while admins control access, oversight, and spend.
+
+---
+
 **[How Anthropic's engineers turn ideas into AI agents](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)**<br><small>Dec 7, 2026 · Best practices</small>
 
 The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.
 
----
+:::details View past updates
 
 **[Containing AI agents with honeytokens](https://www.anthropic.com/research/honeytokens)**<br><small>Dec 3, 2026 · Insights</small>
 
@@ -2729,7 +2747,7 @@ Learn how four organizations measure the value of Claude Code across the softwar
 
 Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.
 
-:::details View past updates
+---
 
 **[New ways to build with Claude on AWS](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)**<br><small>Dec 2, 2026 · Enterprise announcements</small>
 
@@ -2741,25 +2759,7 @@ Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give AW
 
 Teams can build and deploy agents with Claude under the AWS governance controls they already use with Claude Managed Agents for Amazon Bedrock.
 
----
-
-**[Claude projects are now in beta on Team and Enterprise plans](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)**<br><small>Nov 30, 2026 · Product updates</small>
-
-Claude projects are in beta on Team and Enterprise plans, so members can run bigger projects with Claude, from research and documents to code.
-
----
-
-**[Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)**<br><small>Nov 30, 2026 · Product updates</small>
-
-Verified public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).
-
----
-
-**[Migrating our Messages API to Rust](https://www.anthropic.com/research/migrating-api-to-rust)**<br><small>Nov 25, 2026 · Insights</small>
-
-How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.
-
 :::
 
-*Updated December 7, 2026*
+*Updated December 8, 2026*
 <!-- CLAUDE_FEED_END -->
