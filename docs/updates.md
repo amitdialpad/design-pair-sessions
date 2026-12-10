@@ -2717,6 +2717,36 @@ Less hunting for context means more time actually designing.
 Latest announcements from Anthropic.
 
 <!-- CLAUDE_FEED_START -->
+**[Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)**<br><small>Dec 9, 2026 · Product updates</small>
+
+Apply the classification your company uses for files and email to how your employees use Claude.
+
+---
+
+**[Find and build on artifacts your coworkers share](https://claude.com/resources/articles/explore-artifacts)**<br><small>Dec 9, 2026 · Product updates</small>
+
+Explore helps your team find artifacts coworkers share and make their own version. It’s in beta on web and desktop, with a public page for new ideas.
+
+---
+
+**[Keep agents working while they wait for tools](https://claude.com/resources/articles/async-tools)**<br><small>Dec 9, 2026 · Product updates</small>
+
+Async tools let Claude keep working while a tool runs. Generally available in the Messages API, and also available in Claude Managed Agents.
+
+---
+
+**[Unhobbling agent harnesses](https://claude.dev/blog/unhobbling-agent-harnesses/)**<br><small>Dec 8, 2026 · Best practices</small>
+
+Common anti-patterns to avoid.
+
+:::details View past updates
+
+**[Our PRs doubled every 45 days. Here's how code review kept up.](https://claude.dev/blog/our-prs-doubled-every-45-days/)**<br><small>Dec 8, 2026 · Best practices</small>
+
+How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.
+
+---
+
 **[Workload Authorization Grant: an open standard for secure agent access](https://claude.com/resources/articles/workload-authorization-grant)**<br><small>Dec 8, 2026 · Product updates</small>
 
 WAG is an open standard built on OAuth that gives each agent its own traceable identity and scoped access to tools and systems.
@@ -2739,37 +2769,7 @@ Claude Tag is now generally available in Slack, so teams can hand Claude work in
 
 The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.
 
-:::details View past updates
-
-**[Containing AI agents with honeytokens](https://www.anthropic.com/research/honeytokens)**<br><small>Dec 3, 2026 · Insights</small>
-
-We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.
-
----
-
-**[Understanding the business value of Claude Code](https://claude.com/resources/articles/understanding-the-business-value-of-claude-code)**<br><small>Dec 3, 2026 · Insights</small>
-
-Learn how four organizations measure the value of Claude Code across the software development lifecycle, with findings on time savings, delivery, and code modernization.
-
----
-
-**[Run Claude on premises via AWS AI Factories](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories)**<br><small>Dec 2, 2026 · Product updates</small>
-
-Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.
-
----
-
-**[New ways to build with Claude on AWS](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)**<br><small>Dec 2, 2026 · Enterprise announcements</small>
-
-Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give AWS customers new options for where Claude runs and who operates it.
-
----
-
-**[Claude Managed Agents for Amazon Bedrock is now available in public preview](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock)**<br><small>Dec 2, 2026 · Product updates</small>
-
-Teams can build and deploy agents with Claude under the AWS governance controls they already use with Claude Managed Agents for Amazon Bedrock.
-
 :::
 
-*Updated December 8, 2026*
+*Updated December 10, 2026*
 <!-- CLAUDE_FEED_END -->
