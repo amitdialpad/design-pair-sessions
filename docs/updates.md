@@ -8,6 +8,16 @@ Auto-synced from Beacon changes merged into [`apps/beacon` in the `dialpad/desig
 
 <!-- BEACON_RELEASES_START -->
 
+<!-- beacon-change:f15f6297e83f65bd1823058d1f55c1b152fbe7bd -->
+
+**Keep Inbox composer drafts across returns, reloads and threads**
+
+Since the composer moved to rich text in March, a draft typed in the Inbox was lost whenever you left the conversation and came back, or reloaded the page. The composer handed the editor an empty string instead of the saved rich-text document, and the editor then saved that empty state over the draft. Three narrower cases from the ticket also lost text: coming back within the 300ms save delay, reloading within it, and a thread composer saving its AI state under the channel's key. This PR gives the editor the saved document as is, and makes saving safe around loads, remounts and page unloads:
+
+<span class="release-meta">[dialpad/design#553](https://github.com/dialpad/design/pull/553) · 8 December 2026</span>
+
+---
+
 <!-- beacon-change:433a032a18cd024009b19c5bc0ba0b99aad70ef4 -->
 
 **Show shared-line texts, team unread, and My and All conversations in Contact Centers**
@@ -78,6 +88,8 @@ A customer session on a shared line starts in one of two ways: the customer reac
 
 ---
 
+:::details View older updates
+
 <!-- beacon-change:7aa1ee8fa835514b4b9b03e70d24be1aa1348249 -->
 
 **Record which operator a missed shared-line call rang**
@@ -87,8 +99,6 @@ Tidewater's generated shared-line calls named who answered, but for a missed cal
 <span class="release-meta">[dialpad/design#515](https://github.com/dialpad/design/pull/515) · 27 November 2026</span>
 
 ---
-
-:::details View older updates
 
 <!-- beacon-change:091da72434f2e7b17303ac47b90c4a7ba99a9ee7 -->
 
