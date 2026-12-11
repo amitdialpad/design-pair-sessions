@@ -2717,6 +2717,18 @@ Less hunting for context means more time actually designing.
 Latest announcements from Anthropic.
 
 <!-- CLAUDE_FEED_START -->
+**[Work has a new rhythm with Claude Duet](https://claude.com/resources/articles/claude-duet-waitlist-lifted)**<br><small>Dec 10, 2026 · Product updates</small>
+
+Claude Duet, a proactive agent for work, is out of research preview with no waitlist. It's available in 150+ countries on Pro, Max, Ultra, and Team plans.
+
+---
+
+**[The political economy of multi-agent governance](https://www.anthropic.com/research/multi-agent-governance)**<br><small>Dec 9, 2026 · Insights</small>
+
+Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”
+
+---
+
 **[Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)**<br><small>Dec 9, 2026 · Product updates</small>
 
 Apply the classification your company uses for files and email to how your employees use Claude.
@@ -2727,7 +2739,7 @@ Apply the classification your company uses for files and email to how your emplo
 
 Explore helps your team find artifacts coworkers share and make their own version. It’s in beta on web and desktop, with a public page for new ideas.
 
----
+:::details View past updates
 
 **[Keep agents working while they wait for tools](https://claude.com/resources/articles/async-tools)**<br><small>Dec 9, 2026 · Product updates</small>
 
@@ -2739,7 +2751,7 @@ Async tools let Claude keep working while a tool runs. Generally available in th
 
 Common anti-patterns to avoid.
 
-:::details View past updates
+---
 
 **[Our PRs doubled every 45 days. Here's how code review kept up.](https://claude.dev/blog/our-prs-doubled-every-45-days/)**<br><small>Dec 8, 2026 · Best practices</small>
 
@@ -2757,19 +2769,7 @@ WAG is an open standard built on OAuth that gives each agent its own traceable i
 
 Meet your AI thinking partner. Tackle complex problems, analyze data, write code, and collaborate on challenging projects.
 
----
-
-**[Claude Tag is now generally available in Slack](https://claude.com/resources/articles/claude-tag-generally-available-in-slack)**<br><small>Dec 8, 2026 · Product updates</small>
-
-Claude Tag is now generally available in Slack, so teams can hand Claude work in a thread while admins control access, oversight, and spend.
-
----
-
-**[How Anthropic's engineers turn ideas into AI agents](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)**<br><small>Dec 7, 2026 · Best practices</small>
-
-The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.
-
 :::
 
-*Updated December 10, 2026*
+*Updated December 11, 2026*
 <!-- CLAUDE_FEED_END -->
