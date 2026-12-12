@@ -1,6 +1,6 @@
 {
   "repo": "dialpad/design",
-  "generated": "2026-12-09T23:45:02.445939+00:00",
+  "generated": "2026-12-12T01:58:17.056069+00:00",
   "files": [
     {
       "path": ".agents/skills/branch-prune/SKILL.md",
@@ -156,11 +156,11 @@
     },
     {
       "path": ".agents/skills/test-audit/SKILL.md",
-      "sha": "319deb5675685af262c513f46a45e50ca71736b2"
+      "sha": "c0ccf19b1393aa404548ee6d735e8b5fafbfbda1"
     },
     {
       "path": ".agents/skills/test-create/SKILL.md",
-      "sha": "75990402929ccc404113c750c4d04553b58896e9"
+      "sha": "e2fe09d42398af5f9371ce1b4d0bc18f222ae1f2"
     },
     {
       "path": ".agents/skills/workflow-edit/SKILL.md",
@@ -200,15 +200,15 @@
     },
     {
       "path": "apps/beacon/.agents/resources/rules/README.md",
-      "sha": "52fc76e375d7fae636b2fa3efae146f2ab3d9cde"
+      "sha": "39e073e6dd0a389c680c38b83c19f5e2eadf4fea"
     },
     {
       "path": "apps/beacon/.agents/resources/rules/ai-prompts.md",
-      "sha": "132ac2ef25bf7748625e1b2a59dc30f7820af280"
+      "sha": "76a64b01620ca895f4440023f9977d3af112c027"
     },
     {
       "path": "apps/beacon/.agents/resources/rules/data-layer.md",
-      "sha": "1cd062f2aad1dd992f424acda6142e8572f09905"
+      "sha": "d954c0aa50f814b9f21364960f89ed79fdc054b5"
     },
     {
       "path": "apps/beacon/.agents/resources/rules/dev-tools.md",
@@ -244,11 +244,11 @@
     },
     {
       "path": "apps/beacon/.agents/resources/rules/logging.md",
-      "sha": "8243b83e920fd578732ad237ebc6f745d6f20c25"
+      "sha": "c745d356f5b2098721a9fd9878b8097737edf902"
     },
     {
       "path": "apps/beacon/.agents/resources/rules/meeting-orchestration.md",
-      "sha": "d46b2dda5ea3093fa59f91b0c8c507e87264e525"
+      "sha": "31c2fa31ce19173f78272643609dda4f9cb7d1ab"
     },
     {
       "path": "apps/beacon/.agents/resources/rules/meeting-system.md",
@@ -256,7 +256,7 @@
     },
     {
       "path": "apps/beacon/.agents/resources/rules/messaging.md",
-      "sha": "123aa1badfa51c8d788a0f6df96606f610c6736b"
+      "sha": "cf5590251fb171e5375470a6c8ab211f1ee7366e"
     },
     {
       "path": "apps/beacon/.agents/resources/rules/navigation.md",
@@ -280,7 +280,7 @@
     },
     {
       "path": "apps/beacon/.agents/resources/rules/schema-design.md",
-      "sha": "74911292a7184b250a0fb02b5f0056c5271c2ddc"
+      "sha": "c4db31bb89f43cfc353e5e20e3208c4cf3efc87a"
     },
     {
       "path": "apps/beacon/.agents/resources/rules/sound-system.md",
@@ -288,7 +288,7 @@
     },
     {
       "path": "apps/beacon/.agents/resources/rules/testing.md",
-      "sha": "e0e42e0a7d44987a76c92071befa5542bd1e534e"
+      "sha": "6528009be7f7f4c6298de270be921934efb7ed52"
     },
     {
       "path": "apps/beacon/.agents/resources/rules/theme.md",
@@ -332,7 +332,7 @@
     },
     {
       "path": "apps/beacon/.agents/skills/component-work.local.md",
-      "sha": "e3a90413c57c4166014ed851c0e41ac885846e36"
+      "sha": "332fc268d13243cdd150993c7f1a0123fcd0f351"
     },
     {
       "path": "apps/beacon/.agents/skills/data-trace.local.md",
@@ -348,7 +348,7 @@
     },
     {
       "path": "apps/beacon/.agents/skills/design-review.local.md",
-      "sha": "a241e9d481977d25f4d81d2422bfbdbf1a0125f1"
+      "sha": "15f0f689a8fd0084c98367d06c6afdcafcf67d8e"
     },
     {
       "path": "apps/beacon/.agents/skills/dev-tools/SKILL.md",
@@ -420,7 +420,7 @@
     },
     {
       "path": "apps/beacon/.agents/skills/pr-prep.local.md",
-      "sha": "c202717d4b9889e41f4ae52c1fcd495d82c4c20b"
+      "sha": "369b3838662ab8ca17d8914c5ba7209313cd98a5"
     },
     {
       "path": "apps/beacon/.agents/skills/pr-reviewer.local.md",
@@ -460,11 +460,11 @@
     },
     {
       "path": "apps/beacon/.agents/skills/test-audit.local.md",
-      "sha": "7508d43cce1f502a6c8e488c330927a9570641f2"
+      "sha": "0ab329048c4f2456c93cd3a94c7db1a9fa88a459"
     },
     {
       "path": "apps/beacon/.agents/skills/test-create.local.md",
-      "sha": "fc42b5892301f88763020b683dbe095deadea87b"
+      "sha": "1a6713cdcac6d4b02d51fb337d9a75e134373319"
     },
     {
       "path": "apps/beacon/.claude/agents/code-refactor-master.md",
@@ -660,7 +660,7 @@
     },
     {
       "path": "apps/beacon/.claude/agents/pr-review/code-reviewer.md",
-      "sha": "5eec46c9e4e1f541f0e4039c3555de9200b4439c"
+      "sha": "7da613f917783a295873e4160e3ef601b731f364"
     },
     {
       "path": "apps/beacon/.claude/agents/pr-review/code-simplifier.md",
@@ -672,15 +672,15 @@
     },
     {
       "path": "apps/beacon/.claude/agents/pr-review/silent-failure-hunter.md",
-      "sha": "6370e167d3c9dc3964782092cb2336db73b53779"
+      "sha": "130db21c87e234c77729e5df73077b893955ced2"
     },
     {
       "path": "apps/beacon/.claude/agents/pr-review/test-analyzer.md",
-      "sha": "3ad63cf36aee3040dc44b09450624e165637d7ae"
+      "sha": "0528bc30aa574c1eb56539d1bb1c2de6a3c65d7c"
     },
     {
       "path": "apps/beacon/.claude/agents/pr-review/type-design-analyzer.md",
-      "sha": "20475632be0cc1a3c144584f22ab5af6bab7af66"
+      "sha": "a0f93714ca266b03be54105e355fc554a6d3f52d"
     },
     {
       "path": "apps/beacon/.claude/agents/prototype-analyzer.md",

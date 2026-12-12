@@ -6,6 +6,32 @@ claim that a new feature has shipped. Use `skill-search` for the current invento
 
 The [toolkit guide](/toolkit) and [prototyping guide](/prototyping) explain how to use them.
 
+## 2026-12-12
+
+### Modified
+
+- `.agents/skills/test-audit/SKILL.md`
+- `.agents/skills/test-create/SKILL.md`
+- `apps/beacon/.agents/resources/rules/README.md`
+- `apps/beacon/.agents/resources/rules/ai-prompts.md`
+- `apps/beacon/.agents/resources/rules/data-layer.md`
+- `apps/beacon/.agents/resources/rules/logging.md`
+- `apps/beacon/.agents/resources/rules/meeting-orchestration.md`
+- `apps/beacon/.agents/resources/rules/messaging.md`
+- `apps/beacon/.agents/resources/rules/schema-design.md`
+- `apps/beacon/.agents/resources/rules/testing.md`
+- `apps/beacon/.agents/skills/component-work.local.md`
+- `apps/beacon/.agents/skills/design-review.local.md`
+- `apps/beacon/.agents/skills/pr-prep.local.md`
+- `apps/beacon/.agents/skills/test-audit.local.md`
+- `apps/beacon/.agents/skills/test-create.local.md`
+- `apps/beacon/.claude/agents/pr-review/code-reviewer.md`
+- `apps/beacon/.claude/agents/pr-review/silent-failure-hunter.md`
+- `apps/beacon/.claude/agents/pr-review/test-analyzer.md`
+- `apps/beacon/.claude/agents/pr-review/type-design-analyzer.md`
+
+---
+
 ## 2026-12-09
 
 ### Modified
