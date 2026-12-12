@@ -2717,6 +2717,12 @@ Less hunting for context means more time actually designing.
 Latest announcements from Anthropic.
 
 <!-- CLAUDE_FEED_START -->
+**[Giving defenders the advantage in the AI transition](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition)**<br><small>Dec 11, 2026 · Best practices</small>
+
+Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.
+
+---
+
 **[Work has a new rhythm with Claude Duet](https://claude.com/resources/articles/claude-duet-waitlist-lifted)**<br><small>Dec 10, 2026 · Product updates</small>
 
 Claude Duet, a proactive agent for work, is out of research preview with no waitlist. It's available in 150+ countries on Pro, Max, Ultra, and Team plans.
@@ -2733,13 +2739,13 @@ Groups of AI agents can fail together even when each one acts sensibly. We look 
 
 Apply the classification your company uses for files and email to how your employees use Claude.
 
----
+:::details View past updates
 
 **[Find and build on artifacts your coworkers share](https://claude.com/resources/articles/explore-artifacts)**<br><small>Dec 9, 2026 · Product updates</small>
 
 Explore helps your team find artifacts coworkers share and make their own version. It’s in beta on web and desktop, with a public page for new ideas.
 
-:::details View past updates
+---
 
 **[Keep agents working while they wait for tools](https://claude.com/resources/articles/async-tools)**<br><small>Dec 9, 2026 · Product updates</small>
 
@@ -2763,13 +2769,7 @@ How we decide which changes need a human reviewer: across the Claude Code CLI an
 
 WAG is an open standard built on OAuth that gives each agent its own traceable identity and scoped access to tools and systems.
 
----
-
-**[Bringing QuickBooks Financial Platform into Claude](https://claude.com/resources/articles/intuit-quickbooks-in-claude)**<br><small>Dec 8, 2026 · Product updates</small>
-
-Meet your AI thinking partner. Tackle complex problems, analyze data, write code, and collaborate on challenging projects.
-
 :::
 
-*Updated December 11, 2026*
+*Updated December 12, 2026*
 <!-- CLAUDE_FEED_END -->
