@@ -1,6 +1,6 @@
 {
   "repo": "dialpad/design",
-  "generated": "2026-12-12T01:58:17.056069+00:00",
+  "generated": "2026-12-13T00:42:06.798596+00:00",
   "files": [
     {
       "path": ".agents/skills/branch-prune/SKILL.md",
@@ -280,7 +280,7 @@
     },
     {
       "path": "apps/beacon/.agents/resources/rules/schema-design.md",
-      "sha": "c4db31bb89f43cfc353e5e20e3208c4cf3efc87a"
+      "sha": "3b6f47c20524e2b45e0b1b2b7f4dd384b3c2746c"
     },
     {
       "path": "apps/beacon/.agents/resources/rules/sound-system.md",
