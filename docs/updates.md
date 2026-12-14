@@ -1206,6 +1206,42 @@ Every Monday. The week's Beacon changes, in plain English.
 
 <!-- BEACON_BRIEF_START -->
 
+### Week of 7–13 Dec 2026
+
+Keep Inbox composer drafts across returns, reloads and threads was the only change merged into Beacon this week. Since the composer moved to rich text in March, a draft typed in the Inbox was lost whenever you left the conversation and came back, or reloaded the page. The composer handed the editor an empty string instead of the saved rich-text document, and the editor then saved that empty state over the draft. Three narrower cases from the ticket also lost text: coming back within the 300ms save delay, reloading within it, and a thread composer saving its AI state under the channel's key. This PR gives the editor the saved document as is, and makes saving safe around loads, remounts and page unloads:
+
+#### What actually changed
+
+- **[Keep Inbox composer drafts across returns, reloads and threads](https://github.com/dialpad/design/pull/553)** (dialpad/design#553). Since the composer moved to rich text in March, a draft typed in the Inbox was lost whenever you left the conversation and came back, or reloaded the page. The composer handed the editor an empty string instead of the saved rich-text document, and the editor then saved that empty state over the draft. Three narrower cases from the ticket also lost text: coming back within the 300ms save delay, reloading within it, and a thread composer saving its AI state under the channel's key. This PR gives the editor the saved document as is, and makes saving safe around loads, remounts and page unloads:
+
+#### The bigger shift
+
+This was a focused week with 1 merged Beacon change. No broader pattern is claimed beyond that source record.
+
+#### Where things are still messy
+
+No unresolved issue was explicitly documented in this week's merged Beacon changes.
+
+#### What's coming next
+
+No follow-on work was explicitly announced in this week's merged Beacon changes.
+
+#### Try this
+
+In the Inbox, open a conversation, type a draft, open Launchpad, then come back. The draft is in the composer.
+
+#### Quick notes
+
+- Source: merged commits and pull requests touching `apps/beacon` in `dialpad/design`.
+- Window: Monday 00:00 through Sunday 23:59 UTC.
+- A migration is reported as a migration, not as a new product release.
+
+#### One thing to remember
+
+The week's Beacon record is Keep Inbox composer drafts across returns, reloads and threads.
+
+---
+
 ### Week of 30 Nov–6 Dec 2026
 
 7 changes merged into Beacon this week: Show shared-line texts, team unread, and My and All conversations in Contact Centers; Bring shared-line text records into Beacon and fix center voicemail access; Write Tidewater's shared texts and team inbox as spec records; Plan Tidewater's shared-line texts, deliveries and inbox state in a dry run; Contact-center History tab lists each center's finished calls; Perf(beacon, world-firestore): DDT-2681 count a published company's tree per collection instead of walking it; Record how a customer session started (Session origin). The details below come directly from the merged monorepo PRs.
@@ -1334,7 +1370,7 @@ Open the changed Beacon area and compare it with the linked merged PR before usi
 
 The week's Beacon record is Remove six functions nothing calls, Grow the Tidewater chat with direct chats and call talk, Coworker calls in direct conversations, Open Tidewater as Mara Kettering, Show Tidewater chat in Beacon from its data model records, Check conversation records and emit Tidewater chat as spec records, Add the Tidewater chat pack, catalog and dry run with recorded Jev choices.
 
----
+:::details View November 2026
 
 ### Week of 9–15 Nov 2026
 
@@ -2647,6 +2683,8 @@ Collapse your right panel right now and watch the feed expand. If you're working
 #### One thing to remember
 
 Less hunting for context means more time actually designing.
+
+:::
 
 :::
 
