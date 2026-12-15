@@ -2755,6 +2755,30 @@ Less hunting for context means more time actually designing.
 Latest announcements from Anthropic.
 
 <!-- CLAUDE_FEED_START -->
+**[Make your own phone widgets with Claude](https://claude.com/resources/articles/make-widgets)**<br><small>Dec 14, 2026 · Product updates</small>
+
+You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Available in beta on Pro, Max, and Ultra plans.
+
+---
+
+**[Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)**<br><small>Dec 14, 2026 · Enterprise announcements</small>
+
+Anthropic's dedicated reseller program helps businesses work with authorized partners in their local languages and currencies.
+
+---
+
+**[Don't let infrastructure slow down your agent build](https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build)**<br><small>Dec 14, 2026 · Best practices</small>
+
+What to request before you build an enterprise AI agent: backend access, test data, an MCP gateway, an agent runtime, observability, and an evaluation harness.
+
+---
+
+**[Introducing a model router for Claude Enterprise](https://claude.com/resources/articles/auto-model-router)**<br><small>Dec 14, 2026 · Product updates</small>
+
+A model router for the unified Claude experience, which brings chat and Cowork together, is available today in beta for Claude Enterprise.
+
+:::details View past updates
+
 **[Giving defenders the advantage in the AI transition](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition)**<br><small>Dec 11, 2026 · Best practices</small>
 
 Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.
@@ -2777,37 +2801,13 @@ Groups of AI agents can fail together even when each one acts sensibly. We look 
 
 Apply the classification your company uses for files and email to how your employees use Claude.
 
-:::details View past updates
+---
 
 **[Find and build on artifacts your coworkers share](https://claude.com/resources/articles/explore-artifacts)**<br><small>Dec 9, 2026 · Product updates</small>
 
 Explore helps your team find artifacts coworkers share and make their own version. It’s in beta on web and desktop, with a public page for new ideas.
 
----
-
-**[Keep agents working while they wait for tools](https://claude.com/resources/articles/async-tools)**<br><small>Dec 9, 2026 · Product updates</small>
-
-Async tools let Claude keep working while a tool runs. Generally available in the Messages API, and also available in Claude Managed Agents.
-
----
-
-**[Unhobbling agent harnesses](https://claude.dev/blog/unhobbling-agent-harnesses/)**<br><small>Dec 8, 2026 · Best practices</small>
-
-Common anti-patterns to avoid.
-
----
-
-**[Our PRs doubled every 45 days. Here's how code review kept up.](https://claude.dev/blog/our-prs-doubled-every-45-days/)**<br><small>Dec 8, 2026 · Best practices</small>
-
-How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.
-
----
-
-**[Workload Authorization Grant: an open standard for secure agent access](https://claude.com/resources/articles/workload-authorization-grant)**<br><small>Dec 8, 2026 · Product updates</small>
-
-WAG is an open standard built on OAuth that gives each agent its own traceable identity and scoped access to tools and systems.
-
 :::
 
-*Updated December 14, 2026*
+*Updated December 15, 2026*
 <!-- CLAUDE_FEED_END -->
