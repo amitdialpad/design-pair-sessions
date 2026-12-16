@@ -2765,6 +2765,30 @@ Less hunting for context means more time actually designing.
 Latest announcements from Anthropic.
 
 <!-- CLAUDE_FEED_START -->
+**[Rethinking Claude Code best practices](https://claude.dev/blog/rethinking-claude-code-best-practices/)**<br><small>Dec 16, 2026 · Best practices</small>
+
+Our best practices moved from the prompt to your setup. Here’s how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks.
+
+---
+
+**[How the Claude Code team uses Artifacts](https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts)**<br><small>Dec 16, 2026 · Best practices</small>
+
+How the Claude Code team uses short-term, or ephemeral artifacts, and living artifacts that provide lasting value and are maintained or connected to live data.
+
+---
+
+**[Let users sign up and connect to your plugin with their Claude account](https://claude.com/resources/articles/connect-plugins-with-claude-account)**<br><small>Dec 16, 2026 · Product updates</small>
+
+Developers can now add Claude as a sign in option for their plugin. Available today in beta.
+
+---
+
+**[Advancing Claude for Microsoft 365](https://claude.com/resources/articles/claude-for-microsoft-365-enterprise)**<br><small>Dec 16, 2026 · Product updates</small>
+
+Claude for Outlook is now generally available on all paid plans, joining Claude for Excel, PowerPoint, and Word.
+
+:::details View past updates
+
 **[Bringing Salesforce into Claude](https://claude.com/resources/articles/salesforce-in-claude)**<br><small>Dec 15, 2026 · Product updates</small>
 
 Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with Anthropic's new Salesforce in Claude plugin.
@@ -2787,35 +2811,11 @@ You can now ask Claude to build custom widgets for your iPhone, iPad, or Android
 
 Anthropic's dedicated reseller program helps businesses work with authorized partners in their local languages and currencies.
 
-:::details View past updates
+---
 
 **[Don't let infrastructure slow down your agent build](https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build)**<br><small>Dec 14, 2026 · Best practices</small>
 
 What to request before you build an enterprise AI agent: backend access, test data, an MCP gateway, an agent runtime, observability, and an evaluation harness.
-
----
-
-**[Introducing a model router for Claude Enterprise](https://claude.com/resources/articles/auto-model-router)**<br><small>Dec 14, 2026 · Product updates</small>
-
-A model router for the unified Claude experience, which brings chat and Cowork together, is available today in beta for Claude Enterprise.
-
----
-
-**[Giving defenders the advantage in the AI transition](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition)**<br><small>Dec 11, 2026 · Best practices</small>
-
-Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.
-
----
-
-**[Work has a new rhythm with Claude Duet](https://claude.com/resources/articles/claude-duet-waitlist-lifted)**<br><small>Dec 10, 2026 · Product updates</small>
-
-Claude Duet, a proactive agent for work, is out of research preview with no waitlist. It's available in 150+ countries on Pro, Max, Ultra, and Team plans.
-
----
-
-**[The political economy of multi-agent governance](https://www.anthropic.com/research/multi-agent-governance)**<br><small>Dec 9, 2026 · Insights</small>
-
-Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”
 
 :::
 
