@@ -2755,6 +2755,18 @@ Less hunting for context means more time actually designing.
 Latest announcements from Anthropic.
 
 <!-- CLAUDE_FEED_START -->
+**[Bringing Salesforce into Claude](https://claude.com/resources/articles/salesforce-in-claude)**<br><small>Dec 15, 2026 · Product updates</small>
+
+Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with Anthropic's new Salesforce in Claude plugin.
+
+---
+
+**[Making Claude Science easier to use and share](https://claude.com/resources/articles/claude-science-easier-to-use-and-share)**<br><small>Dec 15, 2026 · Product updates</small>
+
+Researchers can now use Claude Science alongside their other projects and tools in Claude.
+
+---
+
 **[Make your own phone widgets with Claude](https://claude.com/resources/articles/make-widgets)**<br><small>Dec 14, 2026 · Product updates</small>
 
 You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Available in beta on Pro, Max, and Ultra plans.
@@ -2765,7 +2777,7 @@ You can now ask Claude to build custom widgets for your iPhone, iPad, or Android
 
 Anthropic's dedicated reseller program helps businesses work with authorized partners in their local languages and currencies.
 
----
+:::details View past updates
 
 **[Don't let infrastructure slow down your agent build](https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build)**<br><small>Dec 14, 2026 · Best practices</small>
 
@@ -2777,7 +2789,7 @@ What to request before you build an enterprise AI agent: backend access, test da
 
 A model router for the unified Claude experience, which brings chat and Cowork together, is available today in beta for Claude Enterprise.
 
-:::details View past updates
+---
 
 **[Giving defenders the advantage in the AI transition](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition)**<br><small>Dec 11, 2026 · Best practices</small>
 
@@ -2795,19 +2807,7 @@ Claude Duet, a proactive agent for work, is out of research preview with no wait
 
 Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”
 
----
-
-**[Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)**<br><small>Dec 9, 2026 · Product updates</small>
-
-Apply the classification your company uses for files and email to how your employees use Claude.
-
----
-
-**[Find and build on artifacts your coworkers share](https://claude.com/resources/articles/explore-artifacts)**<br><small>Dec 9, 2026 · Product updates</small>
-
-Explore helps your team find artifacts coworkers share and make their own version. It’s in beta on web and desktop, with a public page for new ideas.
-
 :::
 
-*Updated December 15, 2026*
+*Updated December 16, 2026*
 <!-- CLAUDE_FEED_END -->
