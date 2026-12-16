@@ -8,6 +8,16 @@ Auto-synced from Beacon changes merged into [`apps/beacon` in the `dialpad/desig
 
 <!-- BEACON_RELEASES_START -->
 
+<!-- beacon-change:61161dc0368e077e473d4499f6d0d7603ac449fc -->
+
+**Reload the offices list when another tab changes an office**
+
+When one tab changes an office, every other tab runs the office sync handler in normal-main.ts. The handler cleared the organization and settings caches but never reloaded the list, so a screen that was already mounted kept showing the old office rows until the user reloaded. The handler now calls useOrganization().getAllOffices() after clearing the caches. The cleared list cache makes that call read the table and assign the shared offices ref the mounted screen holds.
+
+<span class="release-meta">[dialpad/design#567](https://github.com/dialpad/design/pull/567) · 16 December 2026</span>
+
+---
+
 <!-- beacon-change:f15f6297e83f65bd1823058d1f55c1b152fbe7bd -->
 
 **Keep Inbox composer drafts across returns, reloads and threads**
@@ -78,6 +88,8 @@ A round publish counts every document under a company three times: in the plan, 
 
 ---
 
+:::details View older updates
+
 <!-- beacon-change:04968ecd81029f73d44fddf5efab8d399c66d5eb -->
 
 **Record how a customer session started (Session origin)**
@@ -87,8 +99,6 @@ A customer session on a shared line starts in one of two ways: the customer reac
 <span class="release-meta">[dialpad/design#517](https://github.com/dialpad/design/pull/517) · 30 November 2026</span>
 
 ---
-
-:::details View older updates
 
 <!-- beacon-change:7aa1ee8fa835514b4b9b03e70d24be1aa1348249 -->
 
