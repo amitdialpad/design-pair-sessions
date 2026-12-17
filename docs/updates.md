@@ -8,6 +8,26 @@ Auto-synced from Beacon changes merged into [`apps/beacon` in the `dialpad/desig
 
 <!-- BEACON_RELEASES_START -->
 
+<!-- beacon-change:998e1c82b55812b0e4ff454721a3571797df47ab -->
+
+**Restore collapsed Home hover preview**
+
+Verified both Beacon layouts in local Chromium. All 20 focused tests, app and test type checks, scoped lint, and formatting passed.
+
+<span class="release-meta">[dialpad/design#570](https://github.com/dialpad/design/pull/570) · 17 December 2026</span>
+
+---
+
+<!-- beacon-change:12165c3f3a50e91b7a9f1afe1ad75339bd371827 -->
+
+**Generate billing transactions in mock:world**
+
+mock:world now derives billingTransactions from the generated calls and call journey events, so the Beacon Billing credits and usage screen has rows to show. The derivation is pure and deterministic: ids come from deterministicUuidV2, and the same calls always produce the same rows. The rates (4 cents per minute,
+
+<span class="release-meta">[dialpad/design#569](https://github.com/dialpad/design/pull/569) · 17 December 2026</span>
+
+---
+
 <!-- beacon-change:61161dc0368e077e473d4499f6d0d7603ac449fc -->
 
 **Reload the offices list when another tab changes an office**
@@ -68,6 +88,8 @@ The generator can now plan customer texts on Tidewater's two shared text lines, 
 
 ---
 
+:::details View older updates
+
 <!-- beacon-change:ed6732fe1717ebd38031abb78c2bf20c03b80abd -->
 
 **Contact-center History tab lists each center's finished calls**
@@ -87,8 +109,6 @@ A round publish counts every document under a company three times: in the plan, 
 <span class="release-meta">[dialpad/design#518](https://github.com/dialpad/design/pull/518) · 30 November 2026</span>
 
 ---
-
-:::details View older updates
 
 <!-- beacon-change:04968ecd81029f73d44fddf5efab8d399c66d5eb -->
 
