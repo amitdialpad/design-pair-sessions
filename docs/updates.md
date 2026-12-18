@@ -8,6 +8,16 @@ Auto-synced from Beacon changes merged into [`apps/beacon` in the `dialpad/desig
 
 <!-- BEACON_RELEASES_START -->
 
+<!-- beacon-change:2c37918b6919b5ab98adb0573787a59aa5634630 -->
+
+**Reject incomplete CallGPT streams**
+
+Local validation passed across 31 focused tests, Beacon app and test type checks, lint, and formatting. Three loopback checks also passed for completion, malformed frames, and a dropped connection.
+
+<span class="release-meta">[dialpad/design#561](https://github.com/dialpad/design/pull/561) · 17 December 2026</span>
+
+---
+
 <!-- beacon-change:998e1c82b55812b0e4ff454721a3571797df47ab -->
 
 **Restore collapsed Home hover preview**
@@ -78,6 +88,8 @@ Tidewater's two shared text lines now have real spec records, written from the t
 
 ---
 
+:::details View older updates
+
 <!-- beacon-change:3c6611bfd89cfc61abf5a4c0b9b77c46738c9761 -->
 
 **Plan Tidewater's shared-line texts, deliveries and inbox state in a dry run**
@@ -87,8 +99,6 @@ The generator can now plan customer texts on Tidewater's two shared text lines, 
 <span class="release-meta">[dialpad/design#524](https://github.com/dialpad/design/pull/524) · 1 December 2026</span>
 
 ---
-
-:::details View older updates
 
 <!-- beacon-change:ed6732fe1717ebd38031abb78c2bf20c03b80abd -->
 
