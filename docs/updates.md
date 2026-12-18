@@ -2795,6 +2795,36 @@ Less hunting for context means more time actually designing.
 Latest announcements from Anthropic.
 
 <!-- CLAUDE_FEED_START -->
+**[The path to an AI-native SDLC: where and how to start](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start)**<br><small>Dec 17, 2026 · Best practices</small>
+
+How to start building an AI-native SDLC with Claude Code: the prerequisites, then three steps to set targets, find your longest wait, and fix one bottleneck.
+
+---
+
+**[Talk instead of type with Claude in more apps and languages](https://claude.com/resources/articles/talk-instead-of-type)**<br><small>Dec 17, 2026 · Product updates</small>
+
+Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.
+
+---
+
+**[Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers](https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards)**<br><small>Dec 17, 2026 · Product updates</small>
+
+Companies building products on Claude can now offer eligible customers zero data retention with Enterprise Frontier Safeguards, in public beta.
+
+---
+
+**[How to evaluate new models: four best practices from six teams](https://claude.com/resources/articles/how-teams-evaluate-new-models)**<br><small>Dec 17, 2026 · Best practices</small>
+
+Real teams share best practices on building evals from real work and finding the right balance between quality and cost.
+
+:::details View past updates
+
+**[How T-Mobile uses Claude to reimagine the customer experience](https://claude.com/resources/articles/how-t-mobile-uses-claude)**<br><small>Dec 17, 2026 · Enterprise announcements</small>
+
+T-Mobile's engineers use Claude to bring new features to T-Life faster, launch T-Mix in a few months, and find the root cause of software issues sooner.
+
+---
+
 **[Rethinking Claude Code best practices](https://claude.dev/blog/rethinking-claude-code-best-practices/)**<br><small>Dec 16, 2026 · Best practices</small>
 
 Our best practices moved from the prompt to your setup. Here’s how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks.
@@ -2817,37 +2847,7 @@ Developers can now add Claude as a sign in option for their plugin. Available to
 
 Claude for Outlook is now generally available on all paid plans, joining Claude for Excel, PowerPoint, and Word.
 
-:::details View past updates
-
-**[Bringing Salesforce into Claude](https://claude.com/resources/articles/salesforce-in-claude)**<br><small>Dec 15, 2026 · Product updates</small>
-
-Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with Anthropic's new Salesforce in Claude plugin.
-
----
-
-**[Making Claude Science easier to use and share](https://claude.com/resources/articles/claude-science-easier-to-use-and-share)**<br><small>Dec 15, 2026 · Product updates</small>
-
-Researchers can now use Claude Science alongside their other projects and tools in Claude.
-
----
-
-**[Make your own phone widgets with Claude](https://claude.com/resources/articles/make-widgets)**<br><small>Dec 14, 2026 · Product updates</small>
-
-You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Available in beta on Pro, Max, and Ultra plans.
-
----
-
-**[Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)**<br><small>Dec 14, 2026 · Enterprise announcements</small>
-
-Anthropic's dedicated reseller program helps businesses work with authorized partners in their local languages and currencies.
-
----
-
-**[Don't let infrastructure slow down your agent build](https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build)**<br><small>Dec 14, 2026 · Best practices</small>
-
-What to request before you build an enterprise AI agent: backend access, test data, an MCP gateway, an agent runtime, observability, and an evaluation harness.
-
 :::
 
-*Updated December 17, 2026*
+*Updated December 18, 2026*
 <!-- CLAUDE_FEED_END -->
