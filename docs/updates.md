@@ -8,6 +8,16 @@ Auto-synced from Beacon changes merged into [`apps/beacon` in the `dialpad/desig
 
 <!-- BEACON_RELEASES_START -->
 
+<!-- beacon-change:60e216f8a45456ddfd70201c7f5d13385f2b438b -->
+
+**DDT-2549, DDT-2484 run conversations on an items table, shared lane and typed sender**
+
+Beacon's conversations were read from rows that did not match the data model's spec, and a message's sender was a display name. This PR moves them onto the spec's shapes. Beacon keeps working as before, and conversationIndex stays as a bridge until read attention moves to items (the next slice).
+
+<span class="release-meta">[dialpad/design#568](https://github.com/dialpad/design/pull/568) · 18 December 2026</span>
+
+---
+
 <!-- beacon-change:2c37918b6919b5ab98adb0573787a59aa5634630 -->
 
 **Reject incomplete CallGPT streams**
@@ -78,6 +88,8 @@ The text sessions, seen records and handling records that #525 added to Tidewate
 
 ---
 
+:::details View older updates
+
 <!-- beacon-change:062160fe8ea354deb2f11f56a61586d90d16ff1b -->
 
 **Write Tidewater's shared texts and team inbox as spec records**
@@ -87,8 +99,6 @@ Tidewater's two shared text lines now have real spec records, written from the t
 <span class="release-meta">[dialpad/design#525](https://github.com/dialpad/design/pull/525) · 2 December 2026</span>
 
 ---
-
-:::details View older updates
 
 <!-- beacon-change:3c6611bfd89cfc61abf5a4c0b9b77c46738c9761 -->
 
