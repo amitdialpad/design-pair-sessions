@@ -2805,11 +2805,29 @@ Less hunting for context means more time actually designing.
 Latest announcements from Anthropic.
 
 <!-- CLAUDE_FEED_START -->
+**[Seven security projects for defenders to start now](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)**<br><small>Dec 18, 2026 · Best practices</small>
+
+Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
+
+---
+
+**[Salesforce’s Meir Amiel on why safeguards belong in architecture](https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture)**<br><small>Dec 18, 2026 · Perspectives</small>
+
+Salesforce's Chief Trust and Infrastructure Officer on the questions security leaders should ask before running frontier AI.
+
+---
+
+**[Morgan Stanley works with Claude to investigate financial differences and help fund administration](https://claude.com/resources/articles/morgan-stanley-works-with-claude)**<br><small>Dec 18, 2026 · Enterprise announcements</small>
+
+Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.
+
+---
+
 **[The path to an AI-native SDLC: where and how to start](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start)**<br><small>Dec 17, 2026 · Best practices</small>
 
 How to start building an AI-native SDLC with Claude Code: the prerequisites, then three steps to set targets, find your longest wait, and fix one bottleneck.
 
----
+:::details View past updates
 
 **[Talk instead of type with Claude in more apps and languages](https://claude.com/resources/articles/talk-instead-of-type)**<br><small>Dec 17, 2026 · Product updates</small>
 
@@ -2827,7 +2845,7 @@ Companies building products on Claude can now offer eligible customers zero data
 
 Real teams share best practices on building evals from real work and finding the right balance between quality and cost.
 
-:::details View past updates
+---
 
 **[How T-Mobile uses Claude to reimagine the customer experience](https://claude.com/resources/articles/how-t-mobile-uses-claude)**<br><small>Dec 17, 2026 · Enterprise announcements</small>
 
@@ -2839,25 +2857,7 @@ T-Mobile's engineers use Claude to bring new features to T-Life faster, launch T
 
 Our best practices moved from the prompt to your setup. Here’s how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks.
 
----
-
-**[How the Claude Code team uses Artifacts](https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts)**<br><small>Dec 16, 2026 · Best practices</small>
-
-How the Claude Code team uses short-term, or ephemeral artifacts, and living artifacts that provide lasting value and are maintained or connected to live data.
-
----
-
-**[Let users sign up and connect to your plugin with their Claude account](https://claude.com/resources/articles/connect-plugins-with-claude-account)**<br><small>Dec 16, 2026 · Product updates</small>
-
-Developers can now add Claude as a sign in option for their plugin. Available today in beta.
-
----
-
-**[Advancing Claude for Microsoft 365](https://claude.com/resources/articles/claude-for-microsoft-365-enterprise)**<br><small>Dec 16, 2026 · Product updates</small>
-
-Claude for Outlook is now generally available on all paid plans, joining Claude for Excel, PowerPoint, and Word.
-
 :::
 
-*Updated December 18, 2026*
+*Updated December 19, 2026*
 <!-- CLAUDE_FEED_END -->
