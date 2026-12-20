@@ -2869,5 +2869,5 @@ Our best practices moved from the prompt to your setup. Here’s how to set up l
 
 :::
 
-*Updated December 19, 2026*
+*Updated December 20, 2026*
 <!-- CLAUDE_FEED_END -->
