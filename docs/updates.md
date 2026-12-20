@@ -8,6 +8,16 @@ Auto-synced from Beacon changes merged into [`apps/beacon` in the `dialpad/desig
 
 <!-- BEACON_RELEASES_START -->
 
+<!-- beacon-change:a7d8769c207b7a94a2243fdd006a57948137b89c -->
+
+**Let every composer get draft updates and keep typed text**
+
+When another tab saved a draft, only the last composer that mounted heard about it, so in the Threads view most composers never updated. The one that did hear could also replace text the user was typing with the other tab's draft. Every composer now registers its own sync callback and ignores updates for other conversations. An update from another tab never replaces text being typed:
+
+<span class="release-meta">[dialpad/design#572](https://github.com/dialpad/design/pull/572) · 19 December 2026</span>
+
+---
+
 <!-- beacon-change:60e216f8a45456ddfd70201c7f5d13385f2b438b -->
 
 **DDT-2549, DDT-2484 run conversations on an items table, shared lane and typed sender**
@@ -78,6 +88,8 @@ Since the composer moved to rich text in March, a draft typed in the Inbox was l
 
 ---
 
+:::details View older updates
+
 <!-- beacon-change:555cdc8bea23103fe4ab82832aa9772ea7a3f292 -->
 
 **Bring shared-line text records into Beacon and fix center voicemail access**
@@ -87,8 +99,6 @@ The text sessions, seen records and handling records that #525 added to Tidewate
 <span class="release-meta">[dialpad/design#527](https://github.com/dialpad/design/pull/527) · 2 December 2026</span>
 
 ---
-
-:::details View older updates
 
 <!-- beacon-change:062160fe8ea354deb2f11f56a61586d90d16ff1b -->
 
