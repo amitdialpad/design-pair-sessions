@@ -1266,6 +1266,47 @@ Every Monday. The week's Beacon changes, in plain English.
 
 <!-- BEACON_BRIEF_START -->
 
+### Week of 14–20 Dec 2026
+
+6 changes merged into Beacon this week: Let every composer get draft updates and keep typed text; DDT-2549, DDT-2484 run conversations on an items table, shared lane and typed sender; Reject incomplete CallGPT streams; Restore collapsed Home hover preview; Generate billing transactions in mock:world; Reload the offices list when another tab changes an office. The details below come directly from the merged monorepo PRs.
+
+#### What actually changed
+
+- **[Let every composer get draft updates and keep typed text](https://github.com/dialpad/design/pull/572)** (dialpad/design#572). When another tab saved a draft, only the last composer that mounted heard about it, so in the Threads view most composers never updated. The one that did hear could also replace text the user was typing with the other tab's draft. Every composer now registers its own sync callback and ignores updates for other conversations. An update from another tab never replaces text being typed:
+- **[DDT-2549, DDT-2484 run conversations on an items table, shared lane and typed sender](https://github.com/dialpad/design/pull/568)** (dialpad/design#568). Beacon's conversations were read from rows that did not match the data model's spec, and a message's sender was a display name. This PR moves them onto the spec's shapes. Beacon keeps working as before, and conversationIndex stays as a bridge until read attention moves to items (the next slice).
+- **[Reject incomplete CallGPT streams](https://github.com/dialpad/design/pull/561)** (dialpad/design#561). Local validation passed across 31 focused tests, Beacon app and test type checks, lint, and formatting. Three loopback checks also passed for completion, malformed frames, and a dropped connection.
+- **[Restore collapsed Home hover preview](https://github.com/dialpad/design/pull/570)** (dialpad/design#570). Verified both Beacon layouts in local Chromium. All 20 focused tests, app and test type checks, scoped lint, and formatting passed.
+- **[Generate billing transactions in mock:world](https://github.com/dialpad/design/pull/569)** (dialpad/design#569). mock:world now derives billingTransactions from the generated calls and call journey events, so the Beacon Billing credits and usage screen has rows to show. The derivation is pure and deterministic: ids come from deterministicUuidV2, and the same calls always produce the same rows. The rates (4 cents per minute, 200 cents per AI session) are illustrative constants, exported from companyProjectionBilling.ts.
+- **[Reload the offices list when another tab changes an office](https://github.com/dialpad/design/pull/567)** (dialpad/design#567). When one tab changes an office, every other tab runs the office sync handler in normal-main.ts. The handler cleared the organization and settings caches but never reloaded the list, so a screen that was already mounted kept showing the old office rows until the user reloaded. The handler now calls useOrganization().getAllOffices() after clearing the caches. The cleared list cache makes that call read the table and assign the shared offices ref the mounted screen holds.
+
+#### The bigger shift
+
+This was a focused week with 6 merged Beacon changes. No broader pattern is claimed beyond those source records.
+
+#### Where things are still messy
+
+No unresolved issue was explicitly documented in this week's merged Beacon changes.
+
+#### What's coming next
+
+- A world-release publish is needed on merge day. The deployed Beacon reads a published release that has no `spec/*` files, so it stops at the boot failure page until a release with them is published. - In the Beacon PR preview, run one short AI Writing prompt and confirm the response streams in and saves when complete. - After merge, verify the new reader is live on hosted Beacon before deploying the updated CallGPT handler. - [ ] In the Beacon PR preview, open Inbox, collapse the Home sidebar, and hover over Home. Confirm the menu opens, stays open as you move into it, and dismisses on Escape. - [ ] Confirm **Open menu** still expands the sidebar and hovering Contacts still opens its preview. - Decide how the publication ledger handles `billingTransactions`. It lists the family as unsupported (expects empty), so a rebuilt bundle with billing rows fails the publication reader audit with `unexpected_rows`. This PR leaves the ledger as is. - Rebuild and republish the committed company bundles once that decision lands. Nothing here writes to Firebase or publishes a bundle. - Generated data has no AI-agent journey events yet, so the `ai-agent` row is covered by the unit spec only.
+
+#### Try this
+
+Open Beacon in two tabs, open the Threads view in both with several thread composers, and save a draft in one thread's composer in tab A. Expect only the matching composer in tab B to show it.
+
+#### Quick notes
+
+- Source: merged commits and pull requests touching `apps/beacon` in `dialpad/design`.
+- Window: Monday 00:00 through Sunday 23:59 UTC.
+- A migration is reported as a migration, not as a new product release.
+
+#### One thing to remember
+
+The week's Beacon record is Let every composer get draft updates and keep typed text, DDT-2549, DDT-2484 run conversations on an items table, shared lane and typed sender, Reject incomplete CallGPT streams, Restore collapsed Home hover preview, Generate billing transactions in mock:world, Reload the offices list when another tab changes an office.
+
+---
+
 ### Week of 7–13 Dec 2026
 
 Keep Inbox composer drafts across returns, reloads and threads was the only change merged into Beacon this week. Since the composer moved to rich text in March, a draft typed in the Inbox was lost whenever you left the conversation and came back, or reloaded the page. The composer handed the editor an empty string instead of the saved rich-text document, and the editor then saved that empty state over the draft. Three narrower cases from the ticket also lost text: coming back within the 300ms save delay, reloading within it, and a thread composer saving its AI state under the channel's key. This PR gives the editor the saved document as is, and makes saving safe around loads, remounts and page unloads:
@@ -1388,7 +1429,7 @@ Open the changed Beacon area and compare it with the linked merged PR before usi
 
 The week's Beacon record is Record which operator a missed shared-line call rang, Carry Tidewater call outcomes into Beacon contact-center rows, Load Tidewater contact-center calls and sponsor voicemails into Beacon data, Write Tidewater contact-center line calls, sessions and engagements as spec records, Entry-problem calls as ticket transfers, a partnerships line, box office hours, Plan Tidewater shared-line calls in a dry run, Specify contact-center routing and call outcomes, Show Tidewater staff calls with sponsors in Beacon, Write Tidewater staff calls with sponsors as spec records, Plan Tidewater staff calls with sponsors in a dry run, DDT-2624, DDT-2635, DDT-2636, DDT-2637 start line, Recents, offline ring, scroll.
 
----
+:::details View November 2026
 
 ### Week of 16–22 Nov 2026
 
@@ -2743,6 +2784,8 @@ Collapse your right panel right now and watch the feed expand. If you're working
 #### One thing to remember
 
 Less hunting for context means more time actually designing.
+
+:::
 
 :::
 
