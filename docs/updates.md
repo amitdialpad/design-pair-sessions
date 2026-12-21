@@ -8,6 +8,16 @@ Auto-synced from Beacon changes merged into [`apps/beacon` in the `dialpad/desig
 
 <!-- BEACON_RELEASES_START -->
 
+<!-- beacon-change:610480e45ece5d9eb25f26876aefa4912071ce73 -->
+
+**Let any member archive a channel and keep every channel with an admin**
+
+Archiving was limited to admins, an archived channel could not be found again, and when the last admin left, the channel was stuck with nobody who could manage it. The last-admin rule also blocked that admin from leaving at all. This PR changes who can archive, makes archived channels findable and restorable, and hands the admin role on when the last admin leaves:
+
+<span class="release-meta">[dialpad/design#577](https://github.com/dialpad/design/pull/577) · 21 December 2026</span>
+
+---
+
 <!-- beacon-change:a7d8769c207b7a94a2243fdd006a57948137b89c -->
 
 **Let every composer get draft updates and keep typed text**
@@ -78,6 +88,8 @@ Since the composer moved to rich text in March, a draft typed in the Inbox was l
 
 ---
 
+:::details View older updates
+
 <!-- beacon-change:433a032a18cd024009b19c5bc0ba0b99aad70ef4 -->
 
 **Show shared-line texts, team unread, and My and All conversations in Contact Centers**
@@ -87,8 +99,6 @@ Since the composer moved to rich text in March, a draft typed in the Inbox was l
 <span class="release-meta">[dialpad/design#535](https://github.com/dialpad/design/pull/535) · 5 December 2026</span>
 
 ---
-
-:::details View older updates
 
 <!-- beacon-change:555cdc8bea23103fe4ab82832aa9772ea7a3f292 -->
 
