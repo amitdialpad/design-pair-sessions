@@ -1,6 +1,6 @@
 {
   "repo": "dialpad/design",
-  "generated": "2026-12-20T14:56:15.979135+00:00",
+  "generated": "2026-12-22T16:17:19.297698+00:00",
   "files": [
     {
       "path": ".agents/skills/branch-prune/SKILL.md",
@@ -292,7 +292,7 @@
     },
     {
       "path": "apps/beacon/.agents/resources/rules/theme.md",
-      "sha": "ca6b392e0ca133c61129f564c5a27cae6228b809"
+      "sha": "b9b03842b57aaabef8a937229a90122c48d051af"
     },
     {
       "path": "apps/beacon/.agents/resources/rules/typescript.md",
@@ -304,7 +304,7 @@
     },
     {
       "path": "apps/beacon/.agents/resources/rules/vue-components.md",
-      "sha": "7994f51e35906fbe340ab56013dedf906b1ddfc1"
+      "sha": "5bb09b5cbf054c0d68d90c058f187271cf587204"
     },
     {
       "path": "apps/beacon/.agents/resources/rules/workflow-security.md",
@@ -348,7 +348,7 @@
     },
     {
       "path": "apps/beacon/.agents/skills/design-review.local.md",
-      "sha": "15f0f689a8fd0084c98367d06c6afdcafcf67d8e"
+      "sha": "4dd3c8c9493175920283477e7beb2c3701c226fd"
     },
     {
       "path": "apps/beacon/.agents/skills/dev-tools/SKILL.md",
@@ -360,7 +360,7 @@
     },
     {
       "path": "apps/beacon/.agents/skills/dialtone-usage.local.md",
-      "sha": "574b02da8f0ac397b22a21eae1af126cf7e81803"
+      "sha": "a120dfe0acdb6b314d2405c47ad461c207b304c3"
     },
     {
       "path": "apps/beacon/.agents/skills/docs-audit.local.md",
@@ -380,7 +380,7 @@
     },
     {
       "path": "apps/beacon/.agents/skills/frontend-patterns/SKILL.md",
-      "sha": "295d6ef98c41bb05374566221664f9e1ffa2dfa8"
+      "sha": "32ab625db0060321d2d601e3ea13b46ce3593888"
     },
     {
       "path": "apps/beacon/.agents/skills/jira.local.md",
@@ -664,7 +664,7 @@
     },
     {
       "path": "apps/beacon/.claude/agents/pr-review/code-simplifier.md",
-      "sha": "d30f117876e31a0262d47ef161e9d4a3c23b9a71"
+      "sha": "8e4d401de34b8a1c8c596899215b063e01cdfb49"
     },
     {
       "path": "apps/beacon/.claude/agents/pr-review/comment-analyzer.md",
