@@ -2878,11 +2878,29 @@ Less hunting for context means more time actually designing.
 Latest announcements from Anthropic.
 
 <!-- CLAUDE_FEED_START -->
+**[Claude Opus 5.6 and Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)**<br><small>Dec 21, 2026 · Product updates</small>
+
+More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.
+
+---
+
+**[Getting the most out of Opus 5.6](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/)**<br><small>Dec 21, 2026 · Best practices</small>
+
+How to hand Opus 5.6 bigger jobs, work from drawings and screenshots, and keep long runs in check.
+
+---
+
+**[Turn ideas into physical objects with Claude 3D Builds](https://claude.com/resources/articles/claude-3d-builds)**<br><small>Dec 21, 2026 · Product updates</small>
+
+Go from idea to 3D model with Claude 3D Builds, now in beta.
+
+---
+
 **[Seven security projects for defenders to start now](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)**<br><small>Dec 18, 2026 · Best practices</small>
 
 Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
 
----
+:::details View past updates
 
 **[Salesforce’s Meir Amiel on why safeguards belong in architecture](https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture)**<br><small>Dec 18, 2026 · Perspectives</small>
 
@@ -2900,7 +2918,7 @@ Morgan Stanley worked with Anthropic to create agents that trace information and
 
 How to start building an AI-native SDLC with Claude Code: the prerequisites, then three steps to set targets, find your longest wait, and fix one bottleneck.
 
-:::details View past updates
+---
 
 **[Talk instead of type with Claude in more apps and languages](https://claude.com/resources/articles/talk-instead-of-type)**<br><small>Dec 17, 2026 · Product updates</small>
 
@@ -2912,25 +2930,7 @@ Dictate in almost any app on your computer, have Claude help you write, and tran
 
 Companies building products on Claude can now offer eligible customers zero data retention with Enterprise Frontier Safeguards, in public beta.
 
----
-
-**[How to evaluate new models: four best practices from six teams](https://claude.com/resources/articles/how-teams-evaluate-new-models)**<br><small>Dec 17, 2026 · Best practices</small>
-
-Real teams share best practices on building evals from real work and finding the right balance between quality and cost.
-
----
-
-**[How T-Mobile uses Claude to reimagine the customer experience](https://claude.com/resources/articles/how-t-mobile-uses-claude)**<br><small>Dec 17, 2026 · Enterprise announcements</small>
-
-T-Mobile's engineers use Claude to bring new features to T-Life faster, launch T-Mix in a few months, and find the root cause of software issues sooner.
-
----
-
-**[Rethinking Claude Code best practices](https://claude.dev/blog/rethinking-claude-code-best-practices/)**<br><small>Dec 16, 2026 · Best practices</small>
-
-Our best practices moved from the prompt to your setup. Here’s how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks.
-
 :::
 
-*Updated December 21, 2026*
+*Updated December 22, 2026*
 <!-- CLAUDE_FEED_END -->
