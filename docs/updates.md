@@ -8,6 +8,16 @@ Auto-synced from Beacon changes merged into [`apps/beacon` in the `dialpad/desig
 
 <!-- BEACON_RELEASES_START -->
 
+<!-- beacon-change:31d361446adff8c8e64ad6b62be9c0f7b9f9993d -->
+
+**Replace useDensity with a scoped layout density reader**
+
+Beacon read the density through useDensity and pickByDensity, which only knew one app-wide value. A pane could not have a density of its own, and the old pickByDensity(a, b, c) positional call hid which value belonged to which density. This PR replaces them with a scoped reader: provideLayoutDensity and useLayoutDensity(), which exposes current, is() and pick().
+
+<span class="release-meta">[dialpad/design#578](https://github.com/dialpad/design/pull/578) · 21 December 2026</span>
+
+---
+
 <!-- beacon-change:610480e45ece5d9eb25f26876aefa4912071ce73 -->
 
 **Let any member archive a channel and keep every channel with an admin**
@@ -78,6 +88,8 @@ When one tab changes an office, every other tab runs the office sync handler in 
 
 ---
 
+:::details View older updates
+
 <!-- beacon-change:f15f6297e83f65bd1823058d1f55c1b152fbe7bd -->
 
 **Keep Inbox composer drafts across returns, reloads and threads**
@@ -87,8 +99,6 @@ Since the composer moved to rich text in March, a draft typed in the Inbox was l
 <span class="release-meta">[dialpad/design#553](https://github.com/dialpad/design/pull/553) · 8 December 2026</span>
 
 ---
-
-:::details View older updates
 
 <!-- beacon-change:433a032a18cd024009b19c5bc0ba0b99aad70ef4 -->
 
