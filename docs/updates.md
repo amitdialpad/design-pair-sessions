@@ -2932,5 +2932,5 @@ Companies building products on Claude can now offer eligible customers zero data
 
 :::
 
-*Updated December 22, 2026*
+*Updated December 23, 2026*
 <!-- CLAUDE_FEED_END -->
