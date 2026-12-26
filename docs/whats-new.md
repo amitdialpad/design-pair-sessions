@@ -6,6 +6,14 @@ claim that a new feature has shipped. Use `skill-search` for the current invento
 
 The [toolkit guide](/toolkit) and [prototyping guide](/prototyping) explain how to use them.
 
+## 2026-12-26
+
+### Modified
+
+- `apps/beacon/.agents/resources/rules/theme.md`
+
+---
+
 ## 2026-12-22
 
 ### Modified
