@@ -8,6 +8,128 @@ Auto-synced from Beacon changes merged into [`apps/beacon` in the `dialpad/desig
 
 <!-- BEACON_RELEASES_START -->
 
+<!-- beacon-change:08161b51f35f5788fddf4ad2d36a0780eacc00ad -->
+
+**Perf(beacon): NO-JIRA look up only the people who reacted**
+
+Every message in a conversation copied the whole contact list and worked out every contact's name, in case the message had reactions. With 10,000 contacts, opening a conversation did that 25 times, once per message.
+
+<span class="release-meta">[dialpad/design#598](https://github.com/dialpad/design/pull/598) · 26 December 2026</span>
+
+---
+
+<!-- beacon-change:52822e18d30b1bb8f2c091387ed830dc55830f22 -->
+
+**Perf(beacon): NO-JIRA rebuild relationship scores without freezing the page**
+
+Beacon scores how closely people work together. On every start it rereads all activity and rebuilds those scores. That work ran in long stretches, and it usually ran twice, because voicemail loading reported changes partway through.
+
+<span class="release-meta">[dialpad/design#596](https://github.com/dialpad/design/pull/596) · 26 December 2026</span>
+
+---
+
+<!-- beacon-change:c35cf3cfccf124df3ae283d3fa2d99c2df536cf7 -->
+
+**Perf(beacon): NO-JIRA skip startup database reads that aren't needed**
+
+Three reads at startup did a lot of work for an answer that was already known.
+
+<span class="release-meta">[dialpad/design#595](https://github.com/dialpad/design/pull/595) · 26 December 2026</span>
+
+---
+
+<!-- beacon-change:4524de876a91cc1aa855112b5252a9a2d48448f3 -->
+
+**Perf(beacon): NO-JIRA load the emoji picker when it is first opened**
+
+The emoji picker brings the data for every emoji with it, and all of that was in the main file that every visit downloads. Now it is a separate file.
+
+<span class="release-meta">[dialpad/design#594](https://github.com/dialpad/design/pull/594) · 26 December 2026</span>
+
+---
+
+<!-- beacon-change:c8eeafece5e325a00b41708ec380e20f21704216 -->
+
+**Perf(beacon): NO-JIRA ship only the icons Beacon uses**
+
+Every visit downloaded all 621 Dialtone icons and 29 illustrations, though Beacon uses only some of them. Dialtone's &lt;DtIcon name="..."&gt; and &lt;DtIllustration name="..."&gt; look an icon up by name, so they carry the whole set with them.
+
+<span class="release-meta">[dialpad/design#593](https://github.com/dialpad/design/pull/593) · 26 December 2026</span>
+
+---
+
+<!-- beacon-change:b43e5103a43bbb324f97d2ff7657fc158ec08227 -->
+
+**Perf(beacon): NO-JIRA load Dialtone's styles once**
+
+Beacon loaded all of Dialtone's CSS twice. It imported the base file and then the default theme file, and the theme file already contains every line of the base file.
+
+<span class="release-meta">[dialpad/design#592](https://github.com/dialpad/design/pull/592) · 26 December 2026</span>
+
+---
+
+<!-- beacon-change:e18f2c647e7f11a5345501ea423b94dbb0823810 -->
+
+**Perf(beacon): NO-JIRA look up contacts by id instead of searching the whole list**
+
+Sidebar rows, conversation titles, avatars and hovercards each found their contact by searching the full contact list, one contact at a time. With 10,000 contacts and hundreds of rows, that kept the page busy for seconds after it looked ready.
+
+<span class="release-meta">[dialpad/design#591](https://github.com/dialpad/design/pull/591) · 26 December 2026</span>
+
+---
+
+<!-- beacon-change:55460ed9e0195b2485ca40667b4939407e940752 -->
+
+**Perf(beacon): NO-JIRA download sounds when they play, not at startup**
+
+Beacon downloaded all 16 sound files (678 KB) on every visit, even when nothing ever rang. Now a sound downloads when it is first played.
+
+<span class="release-meta">[dialpad/design#590](https://github.com/dialpad/design/pull/590) · 26 December 2026</span>
+
+---
+
+:::details View older updates
+
+<!-- beacon-change:a523d01bccf9f71bec87984faa73df0e91e8eb84 -->
+
+**Perf(repo, beacon): NO-JIRA keep only theme preview colors in the main file**
+
+The theme pickers show two colors per theme: an accent and a surface. To get them, Beacon imported the full light and dark token files of all 49 themes into its main file. Now a script copies just those two colors. All theme colors are the same as before: 0 differences in 110 cases, including unknown themes.
+
+<span class="release-meta">[dialpad/design#589](https://github.com/dialpad/design/pull/589) · 26 December 2026</span>
+
+---
+
+<!-- beacon-change:86ea7702275032f315a798a0fa41944016ebd2bf -->
+
+**Perf(repo): NO-JIRA compress company data when it is published**
+
+Production serves files exactly as they are stored, and company data is stored uncompressed. So a first visit downloads all of it at full size. The publish workflow now stores the data compressed, and browsers unpack it as usual.
+
+<span class="release-meta">[dialpad/design#588](https://github.com/dialpad/design/pull/588) · 26 December 2026</span>
+
+---
+
+<!-- beacon-change:f44ed523de40c0466da2e522a064f5d6ea2d0b77 -->
+
+**Perf(beacon): NO-JIRA hide the loading screen as soon as the app is ready**
+
+Beacon kept its loading screen up for at least 4 seconds, even when the app behind it was ready much sooner. This PR removes that minimum. The loading screen still waits until the app is ready, then does its usual fade.
+
+<span class="release-meta">[dialpad/design#585](https://github.com/dialpad/design/pull/585) · 26 December 2026</span>
+
+---
+
+<!-- beacon-change:eb468a7f7be870073f008b25b9feda115411f5dd -->
+
+**Perf(beacon): NO-JIRA start downloading the app file with the page**
+
+Beacon's largest file is imported only after the company settings have loaded, so the browser finds out about it late and starts that download late.
+
+<span class="release-meta">[dialpad/design#597](https://github.com/dialpad/design/pull/597) · 26 December 2026</span>
+
+---
+
 <!-- beacon-change:31d361446adff8c8e64ad6b62be9c0f7b9f9993d -->
 
 **Replace useDensity with a scoped layout density reader**
@@ -87,8 +209,6 @@ When one tab changes an office, every other tab runs the office sync handler in 
 <span class="release-meta">[dialpad/design#567](https://github.com/dialpad/design/pull/567) · 16 December 2026</span>
 
 ---
-
-:::details View older updates
 
 <!-- beacon-change:f15f6297e83f65bd1823058d1f55c1b152fbe7bd -->
 
