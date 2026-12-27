@@ -1,6 +1,6 @@
 {
   "repo": "dialpad/design",
-  "generated": "2026-12-26T15:23:38.861025+00:00",
+  "generated": "2026-12-27T15:45:57.065785+00:00",
   "files": [
     {
       "path": ".agents/skills/branch-prune/SKILL.md",
@@ -232,7 +232,7 @@
     },
     {
       "path": "apps/beacon/.agents/resources/rules/entity-ids.md",
-      "sha": "bb1518bd68901ff2c1d245265dd7bd1a6fc682ee"
+      "sha": "300f2dd0bde10257205fc79ebc5d975c00d7e14d"
     },
     {
       "path": "apps/beacon/.agents/resources/rules/feature-flags.md",
@@ -532,7 +532,7 @@
     },
     {
       "path": "apps/beacon/.claude/agents/mock-data/billing-transaction-generator.md",
-      "sha": "43796ef8d0288fc200f47c7772b3bbe0153ff8bd"
+      "sha": "0e97f02963975f6477001c7e599d1b34e844cd7d"
     },
     {
       "path": "apps/beacon/.claude/agents/mock-data/bookmark-generator.md",

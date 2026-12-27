@@ -6,6 +6,15 @@ claim that a new feature has shipped. Use `skill-search` for the current invento
 
 The [toolkit guide](/toolkit) and [prototyping guide](/prototyping) explain how to use them.
 
+## 2026-12-27
+
+### Modified
+
+- `apps/beacon/.agents/resources/rules/entity-ids.md`
+- `apps/beacon/.claude/agents/mock-data/billing-transaction-generator.md`
+
+---
+
 ## 2026-12-26
 
 ### Modified
