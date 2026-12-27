@@ -8,6 +8,148 @@ Auto-synced from Beacon changes merged into [`apps/beacon` in the `dialpad/desig
 
 <!-- BEACON_RELEASES_START -->
 
+<!-- beacon-change:836185a84fbf694850dd9ca7e01f1eb600269a69 -->
+
+**Move billing rows and screens to the spec's BillingTransaction shape**
+
+Beacon's billing rows and billing screens used their own field names, so they did not match the data model spec's BillingTransaction. They now do. Screens look and add up the same. **Merge order**
+
+<span class="release-meta">[dialpad/design#614](https://github.com/dialpad/design/pull/614) · 27 December 2026</span>
+
+---
+
+<!-- beacon-change:304ea68a3fe1b470ab246550a9fa668c5fa1263d -->
+
+**Perf(beacon): NO-JIRA refresh the unread state of many threads in one pass**
+
+<span class="release-meta">[dialpad/design#615](https://github.com/dialpad/design/pull/615) · 27 December 2026</span>
+
+---
+
+<!-- beacon-change:84bf098c5773a0dbddd8bbe963bc775b945cb11d -->
+
+**Perf(beacon): NO-JIRA draw the Channels page and contact-center History in steps**
+
+<span class="release-meta">[dialpad/design#616](https://github.com/dialpad/design/pull/616) · 27 December 2026</span>
+
+---
+
+<!-- beacon-change:466a7baaf42b527a9ddf6c2f217840954eb0a9c8 -->
+
+**Perf(beacon): NO-JIRA find unread mentions without reading everyone's**
+
+<span class="release-meta">[dialpad/design#613](https://github.com/dialpad/design/pull/613) · 27 December 2026</span>
+
+---
+
+<!-- beacon-change:dfaddb9330dc3b52c3205cb21fc0df364ad06dc2 -->
+
+**Perf(beacon): NO-JIRA read records by id in one go instead of one at a time**
+
+<span class="release-meta">[dialpad/design#612](https://github.com/dialpad/design/pull/612) · 27 December 2026</span>
+
+---
+
+<!-- beacon-change:bebd32f0a178bd7b6eba1c45fe68ee8ad2cbbad3 -->
+
+**Perf(beacon): NO-JIRA look channels up by id instead of searching the list for every row**
+
+##
+
+<span class="release-meta">[dialpad/design#611](https://github.com/dialpad/design/pull/611) · 26 December 2026</span>
+
+---
+
+<!-- beacon-change:4d7087977f380a6f8f974ddcc2dfe2dd19609035 -->
+
+**Perf(beacon): NO-JIRA find a linked or pinned message without reading them all**
+
+<span class="release-meta">[dialpad/design#610](https://github.com/dialpad/design/pull/610) · 26 December 2026</span>
+
+---
+
+<!-- beacon-change:cdcf0d1ed0b1c55b4f03014e821fe9527555f785 -->
+
+**Perf(beacon): NO-JIRA send and delete a channel-wide mention without a long wait**
+
+When you write @channel, Beacon saves a few records for every member: their notification, their unread mark, and one record each for the desktop alert, the pop-up and the sound. The rules for what gets stored moved to readAttentionRows.ts, so one member and 2,000 members go through the same code.
+
+<span class="release-meta">[dialpad/design#609](https://github.com/dialpad/design/pull/609) · 26 December 2026</span>
+
+---
+
+:::details View older updates
+
+<!-- beacon-change:32abb8d28ca68051c5df3c46cc8e227f8b3a5289 -->
+
+**Perf(beacon): NO-JIRA open and send in very large channels without a wait**
+
+In a channel that holds a whole company, Beacon did work for every member, one member at a time.
+
+<span class="release-meta">[dialpad/design#608](https://github.com/dialpad/design/pull/608) · 26 December 2026</span>
+
+---
+
+<!-- beacon-change:2fde1ebd68a221ec0f267a5965668693cc614a02 -->
+
+**Perf(beacon): NO-JIRA update relationship scores without freezing the page after a send**
+
+After each message you send, Beacon works out again how closely people work together. For that it read every channel in the same sidebar section, about 11,900 rows here, whichever channel you were in. It scored them in one go, and nothing on the page responded until it was done.
+
+<span class="release-meta">[dialpad/design#607](https://github.com/dialpad/design/pull/607) · 26 December 2026</span>
+
+---
+
+<!-- beacon-change:cd2fcf6b9a2d920530d0cfe2a649d674038d1304 -->
+
+**Perf(beacon): NO-JIRA draw long settings tables in steps**
+
+The shared data table drew every row at once: 2,000 users made 68,615 page elements. This covers Users, Phone Numbers, Groups, Offices, Coaching Teams and Usage History.
+
+<span class="release-meta">[dialpad/design#606](https://github.com/dialpad/design/pull/606) · 26 December 2026</span>
+
+---
+
+<!-- beacon-change:8b76c49ac11c35df9847b367323f635cc6fc1c3d -->
+
+**Perf(beacon): NO-JIRA index calls once for New Call's last used numbers**
+
+New Call shows the number you last used for each person. To find it, the page went through every call again for every person: 8,000 people times 3,000 calls.
+
+<span class="release-meta">[dialpad/design#605](https://github.com/dialpad/design/pull/605) · 26 December 2026</span>
+
+---
+
+<!-- beacon-change:538f66834bef9ea1a57ee694462a72800d9a0d17 -->
+
+**Perf(beacon): NO-JIRA show at most 50 people in the mention list**
+
+Typing @ in a message drew every person in the company: 9,983 list items and 113,816 page elements, drawn again on every letter.
+
+<span class="release-meta">[dialpad/design#604](https://github.com/dialpad/design/pull/604) · 26 December 2026</span>
+
+---
+
+<!-- beacon-change:10bb187d197c707d91650928534f27e35268e107 -->
+
+**Perf(beacon): NO-JIRA draw people picker options 50 at a time**
+
+The people picker drew every person it could offer. On a big account that is 10,031 options and 71,386 page elements, drawn at once each time the list opened. This covers every place that uses the picker: "Send message", new group, add participants, add members, channel settings and New Call.
+
+<span class="release-meta">[dialpad/design#603](https://github.com/dialpad/design/pull/603) · 26 December 2026</span>
+
+---
+
+<!-- beacon-change:4700bde3c39ebc87f15a754f85d28436ffc5a034 -->
+
+**Perf(beacon): NO-JIRA draw the loading animation's blur on a small canvas**
+
+The loading screen blurs its colors across the whole window on every frame. A graphics card does that in a few milliseconds. Without one, each frame takes over 100 ms, and Beacon has to start in the gaps. | One frame | Before | After | | --- | --- | --- | | Chrome, no graphics card | 134 ms (281 ms at 2x pixel density) | 4 ms (13 ms) | | Firefox | 1,133 ms (2,060 ms) | 5 ms (17 ms) | | Chrome with graphics | 5 to 6 ms | 1 ms |
+
+<span class="release-meta">[dialpad/design#601](https://github.com/dialpad/design/pull/601) · 26 December 2026</span>
+
+---
+
 <!-- beacon-change:08161b51f35f5788fddf4ad2d36a0780eacc00ad -->
 
 **Perf(beacon): NO-JIRA look up only the people who reacted**
@@ -87,8 +229,6 @@ Beacon downloaded all 16 sound files (678 KB) on every visit, even when nothing 
 <span class="release-meta">[dialpad/design#590](https://github.com/dialpad/design/pull/590) · 26 December 2026</span>
 
 ---
-
-:::details View older updates
 
 <!-- beacon-change:a523d01bccf9f71bec87984faa73df0e91e8eb84 -->
 
