@@ -1546,6 +1546,70 @@ Every Monday. The week's Beacon changes, in plain English.
 
 <!-- BEACON_BRIEF_START -->
 
+### Week of 21–27 Dec 2026
+
+29 changes merged into Beacon this week: Move billing rows and screens to the spec's BillingTransaction shape; Perf(beacon): NO-JIRA refresh the unread state of many threads in one pass; Perf(beacon): NO-JIRA draw the Channels page and contact-center History in steps; Perf(beacon): NO-JIRA find unread mentions without reading everyone's; Perf(beacon): NO-JIRA read records by id in one go instead of one at a time; Perf(beacon): NO-JIRA look channels up by id instead of searching the list for every row; Perf(beacon): NO-JIRA find a linked or pinned message without reading them all; Perf(beacon): NO-JIRA send and delete a channel-wide mention without a long wait; Perf(beacon): NO-JIRA open and send in very large channels without a wait; Perf(beacon): NO-JIRA update relationship scores without freezing the page after a send; Perf(beacon): NO-JIRA draw long settings tables in steps; Perf(beacon): NO-JIRA index calls once for New Call's last used numbers; Perf(beacon): NO-JIRA show at most 50 people in the mention list; Perf(beacon): NO-JIRA draw people picker options 50 at a time; Perf(beacon): NO-JIRA draw the loading animation's blur on a small canvas; Perf(beacon): NO-JIRA look up only the people who reacted; Perf(beacon): NO-JIRA rebuild relationship scores without freezing the page; Perf(beacon): NO-JIRA skip startup database reads that aren't needed; Perf(beacon): NO-JIRA load the emoji picker when it is first opened; Perf(beacon): NO-JIRA ship only the icons Beacon uses; Perf(beacon): NO-JIRA load Dialtone's styles once; Perf(beacon): NO-JIRA look up contacts by id instead of searching the whole list; Perf(beacon): NO-JIRA download sounds when they play, not at startup; Perf(repo, beacon): NO-JIRA keep only theme preview colors in the main file; Perf(repo): NO-JIRA compress company data when it is published; Perf(beacon): NO-JIRA hide the loading screen as soon as the app is ready; Perf(beacon): NO-JIRA start downloading the app file with the page; Replace useDensity with a scoped layout density reader; Let any member archive a channel and keep every channel with an admin. The details below come directly from the merged monorepo PRs.
+
+#### What actually changed
+
+- **[Move billing rows and screens to the spec's BillingTransaction shape](https://github.com/dialpad/design/pull/614)** (dialpad/design#614). Beacon's billing rows and billing screens used their own field names, so they did not match the data model spec's BillingTransaction. They now do. Screens look and add up the same. **Merge order**
+- **[Perf(beacon): NO-JIRA refresh the unread state of many threads in one pass](https://github.com/dialpad/design/pull/615)** (dialpad/design#615). 
+- **[Perf(beacon): NO-JIRA draw the Channels page and contact-center History in steps](https://github.com/dialpad/design/pull/616)** (dialpad/design#616). 
+- **[Perf(beacon): NO-JIRA find unread mentions without reading everyone's](https://github.com/dialpad/design/pull/613)** (dialpad/design#613). 
+- **[Perf(beacon): NO-JIRA read records by id in one go instead of one at a time](https://github.com/dialpad/design/pull/612)** (dialpad/design#612). 
+- **[Perf(beacon): NO-JIRA look channels up by id instead of searching the list for every row](https://github.com/dialpad/design/pull/611)** (dialpad/design#611). 
+- **[Perf(beacon): NO-JIRA find a linked or pinned message without reading them all](https://github.com/dialpad/design/pull/610)** (dialpad/design#610). 
+- **[Perf(beacon): NO-JIRA send and delete a channel-wide mention without a long wait](https://github.com/dialpad/design/pull/609)** (dialpad/design#609). When you write @channel, Beacon saves a few records for every member: their notification, their unread mark, and one record each for the desktop alert, the pop-up and the sound. The rules for what gets stored moved to readAttentionRows.ts, so one member and 2,000 members go through the same code.
+- **[Perf(beacon): NO-JIRA open and send in very large channels without a wait](https://github.com/dialpad/design/pull/608)** (dialpad/design#608). In a channel that holds a whole company, Beacon did work for every member, one member at a time.
+- **[Perf(beacon): NO-JIRA update relationship scores without freezing the page after a send](https://github.com/dialpad/design/pull/607)** (dialpad/design#607). After each message you send, Beacon works out again how closely people work together. For that it read every channel in the same sidebar section, about 11,900 rows here, whichever channel you were in. It scored them in one go, and nothing on the page responded until it was done.
+- **[Perf(beacon): NO-JIRA draw long settings tables in steps](https://github.com/dialpad/design/pull/606)** (dialpad/design#606). The shared data table drew every row at once: 2,000 users made 68,615 page elements. This covers Users, Phone Numbers, Groups, Offices, Coaching Teams and Usage History.
+- **[Perf(beacon): NO-JIRA index calls once for New Call's last used numbers](https://github.com/dialpad/design/pull/605)** (dialpad/design#605). New Call shows the number you last used for each person. To find it, the page went through every call again for every person: 8,000 people times 3,000 calls.
+- **[Perf(beacon): NO-JIRA show at most 50 people in the mention list](https://github.com/dialpad/design/pull/604)** (dialpad/design#604). Typing @ in a message drew every person in the company: 9,983 list items and 113,816 page elements, drawn again on every letter.
+- **[Perf(beacon): NO-JIRA draw people picker options 50 at a time](https://github.com/dialpad/design/pull/603)** (dialpad/design#603). The people picker drew every person it could offer. On a big account that is 10,031 options and 71,386 page elements, drawn at once each time the list opened. This covers every place that uses the picker: "Send message", new group, add participants, add members, channel settings and New Call.
+- **[Perf(beacon): NO-JIRA draw the loading animation's blur on a small canvas](https://github.com/dialpad/design/pull/601)** (dialpad/design#601). The loading screen blurs its colors across the whole window on every frame. A graphics card does that in a few milliseconds. Without one, each frame takes over 100 ms, and Beacon has to start in the gaps. | One frame | Before | After | | --- | --- | --- | | Chrome, no graphics card | 134 ms (281 ms at 2x pixel density) | 4 ms (13 ms) | | Firefox | 1,133 ms (2,060 ms) | 5 ms (17 ms) | | Chrome with graphics | 5 to 6 ms | 1 ms |
+- **[Perf(beacon): NO-JIRA look up only the people who reacted](https://github.com/dialpad/design/pull/598)** (dialpad/design#598). Every message in a conversation copied the whole contact list and worked out every contact's name, in case the message had reactions. With 10,000 contacts, opening a conversation did that 25 times, once per message.
+- **[Perf(beacon): NO-JIRA rebuild relationship scores without freezing the page](https://github.com/dialpad/design/pull/596)** (dialpad/design#596). Beacon scores how closely people work together. On every start it rereads all activity and rebuilds those scores. That work ran in long stretches, and it usually ran twice, because voicemail loading reported changes partway through.
+- **[Perf(beacon): NO-JIRA skip startup database reads that aren't needed](https://github.com/dialpad/design/pull/595)** (dialpad/design#595). Three reads at startup did a lot of work for an answer that was already known.
+- **[Perf(beacon): NO-JIRA load the emoji picker when it is first opened](https://github.com/dialpad/design/pull/594)** (dialpad/design#594). The emoji picker brings the data for every emoji with it, and all of that was in the main file that every visit downloads. Now it is a separate file.
+- **[Perf(beacon): NO-JIRA ship only the icons Beacon uses](https://github.com/dialpad/design/pull/593)** (dialpad/design#593). Every visit downloaded all 621 Dialtone icons and 29 illustrations, though Beacon uses only some of them. Dialtone's &lt;DtIcon name="..."&gt; and &lt;DtIllustration name="..."&gt; look an icon up by name, so they carry the whole set with them.
+- **[Perf(beacon): NO-JIRA load Dialtone's styles once](https://github.com/dialpad/design/pull/592)** (dialpad/design#592). Beacon loaded all of Dialtone's CSS twice. It imported the base file and then the default theme file, and the theme file already contains every line of the base file.
+- **[Perf(beacon): NO-JIRA look up contacts by id instead of searching the whole list](https://github.com/dialpad/design/pull/591)** (dialpad/design#591). Sidebar rows, conversation titles, avatars and hovercards each found their contact by searching the full contact list, one contact at a time. With 10,000 contacts and hundreds of rows, that kept the page busy for seconds after it looked ready.
+- **[Perf(beacon): NO-JIRA download sounds when they play, not at startup](https://github.com/dialpad/design/pull/590)** (dialpad/design#590). Beacon downloaded all 16 sound files (678 KB) on every visit, even when nothing ever rang. Now a sound downloads when it is first played.
+- **[Perf(repo, beacon): NO-JIRA keep only theme preview colors in the main file](https://github.com/dialpad/design/pull/589)** (dialpad/design#589). The theme pickers show two colors per theme: an accent and a surface. To get them, Beacon imported the full light and dark token files of all 49 themes into its main file. Now a script copies just those two colors. All theme colors are the same as before: 0 differences in 110 cases, including unknown themes.
+- **[Perf(repo): NO-JIRA compress company data when it is published](https://github.com/dialpad/design/pull/588)** (dialpad/design#588). Production serves files exactly as they are stored, and company data is stored uncompressed. So a first visit downloads all of it at full size. The publish workflow now stores the data compressed, and browsers unpack it as usual.
+- **[Perf(beacon): NO-JIRA hide the loading screen as soon as the app is ready](https://github.com/dialpad/design/pull/585)** (dialpad/design#585). Beacon kept its loading screen up for at least 4 seconds, even when the app behind it was ready much sooner. This PR removes that minimum. The loading screen still waits until the app is ready, then does its usual fade. Reloading a tab does not change: it already skips the loading screen.
+- **[Perf(beacon): NO-JIRA start downloading the app file with the page](https://github.com/dialpad/design/pull/597)** (dialpad/design#597). Beacon's largest file is imported only after the company settings have loaded, so the browser finds out about it late and starts that download late.
+- **[Replace useDensity with a scoped layout density reader](https://github.com/dialpad/design/pull/578)** (dialpad/design#578). Beacon read the density through useDensity and pickByDensity, which only knew one app-wide value. A pane could not have a density of its own, and the old pickByDensity(a, b, c) positional call hid which value belonged to which density. This PR replaces them with a scoped reader: provideLayoutDensity and useLayoutDensity(), which exposes current, is() and pick().
+- **[Let any member archive a channel and keep every channel with an admin](https://github.com/dialpad/design/pull/577)** (dialpad/design#577). Archiving was limited to admins, an archived channel could not be found again, and when the last admin left, the channel was stuck with nobody who could manage it. The last-admin rule also blocked that admin from leaving at all. This PR changes who can archive, makes archived channels findable and restorable, and hands the admin role on when the last admin leaves:
+
+#### The bigger shift
+
+This was a focused week with 29 merged Beacon changes. No broader pattern is claimed beyond those source records.
+
+#### Where things are still messy
+
+No unresolved issue was explicitly documented in this week's merged Beacon changes.
+
+#### What's coming next
+
+- [ ] #579 also updates Dialtone. Run its checks again after this merges, because the new test may ask for `pnpm generate:theme-tokens` there. **Pre-flight** | Check | Result | | --- | --- | | Theme specs | 89 of 89 pass | | `node --test .github/scripts/*.test.mjs` | 350 of 350 pass | | `pnpm type-check` (Beacon) | pass | | ESLint and Prettier on changed files | pass | | `pnpm build:beacon` | pass | - [ ] After the next publish, open Beacon and check in the Network panel that a file under `/world-releases/releases/` has `content-encoding: gzip`. **Pre-flight** | Check | Result | | --- | --- | | `node --test .github/scripts/*.test.mjs` | 351 of 351 pass | | Proxy tests | 80 of 80 pass | | `pnpm check:workflow-security` | pass | | Prettier on changed files | pass | - [ ] Only the animation fades today; its plain background stays until the end. Fading both would show Beacon up to 0.5 s sooner. - [ ] If the logo should always show, start it earlier in the animation instead of making people wait for it. **Pre-flight** | Check | Result | | --- | --- | | Changed specs | 50 of 50 pass | | `pnpm type-check` (Beacon) | pass | | `pnpm lint` (Beacon) | pass, zero warnings | | `pnpm build:beacon` | pass |
+
+#### Try this
+
+In a company with more than 100 users, open Settings &gt; Users and scroll down slowly. Rows keep coming, with no blank gap.
+
+#### Quick notes
+
+- Source: merged commits and pull requests touching `apps/beacon` in `dialpad/design`.
+- Window: Monday 00:00 through Sunday 23:59 UTC.
+- A migration is reported as a migration, not as a new product release.
+
+#### One thing to remember
+
+The week's Beacon record is Move billing rows and screens to the spec's BillingTransaction shape, Perf(beacon): NO-JIRA refresh the unread state of many threads in one pass, Perf(beacon): NO-JIRA draw the Channels page and contact-center History in steps, Perf(beacon): NO-JIRA find unread mentions without reading everyone's, Perf(beacon): NO-JIRA read records by id in one go instead of one at a time, Perf(beacon): NO-JIRA look channels up by id instead of searching the list for every row, Perf(beacon): NO-JIRA find a linked or pinned message without reading them all, Perf(beacon): NO-JIRA send and delete a channel-wide mention without a long wait, Perf(beacon): NO-JIRA open and send in very large channels without a wait, Perf(beacon): NO-JIRA update relationship scores without freezing the page after a send, Perf(beacon): NO-JIRA draw long settings tables in steps, Perf(beacon): NO-JIRA index calls once for New Call's last used numbers, Perf(beacon): NO-JIRA show at most 50 people in the mention list, Perf(beacon): NO-JIRA draw people picker options 50 at a time, Perf(beacon): NO-JIRA draw the loading animation's blur on a small canvas, Perf(beacon): NO-JIRA look up only the people who reacted, Perf(beacon): NO-JIRA rebuild relationship scores without freezing the page, Perf(beacon): NO-JIRA skip startup database reads that aren't needed, Perf(beacon): NO-JIRA load the emoji picker when it is first opened, Perf(beacon): NO-JIRA ship only the icons Beacon uses, Perf(beacon): NO-JIRA load Dialtone's styles once, Perf(beacon): NO-JIRA look up contacts by id instead of searching the whole list, Perf(beacon): NO-JIRA download sounds when they play, not at startup, Perf(repo, beacon): NO-JIRA keep only theme preview colors in the main file, Perf(repo): NO-JIRA compress company data when it is published, Perf(beacon): NO-JIRA hide the loading screen as soon as the app is ready, Perf(beacon): NO-JIRA start downloading the app file with the page, Replace useDensity with a scoped layout density reader, Let any member archive a channel and keep every channel with an admin.
+
+---
+
 ### Week of 14–20 Dec 2026
 
 6 changes merged into Beacon this week: Let every composer get draft updates and keep typed text; DDT-2549, DDT-2484 run conversations on an items table, shared lane and typed sender; Reject incomplete CallGPT streams; Restore collapsed Home hover preview; Generate billing transactions in mock:world; Reload the offices list when another tab changes an office. The details below come directly from the merged monorepo PRs.
@@ -1663,7 +1727,7 @@ Click Contact Centers in the sidebar. You stay on the page with the Contact Cent
 
 The week's Beacon record is Show shared-line texts, team unread, and My and All conversations in Contact Centers, Bring shared-line text records into Beacon and fix center voicemail access, Write Tidewater's shared texts and team inbox as spec records, Plan Tidewater's shared-line texts, deliveries and inbox state in a dry run, Contact-center History tab lists each center's finished calls, Perf(beacon, world-firestore): DDT-2681 count a published company's tree per collection instead of walking it, Record how a customer session started (Session origin).
 
----
+:::details View November 2026
 
 ### Week of 23–29 Nov 2026
 
@@ -3064,6 +3128,8 @@ Collapse your right panel right now and watch the feed expand. If you're working
 #### One thing to remember
 
 Less hunting for context means more time actually designing.
+
+:::
 
 :::
 
