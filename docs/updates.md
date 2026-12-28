@@ -8,6 +8,16 @@ Auto-synced from Beacon changes merged into [`apps/beacon` in the `dialpad/desig
 
 <!-- BEACON_RELEASES_START -->
 
+<!-- beacon-change:7c104afa34de6746febbe5eb8079d254917c8b7a -->
+
+**Bill Tidewater usage and give its offices credits**
+
+Tidewater's Credits &amp; Usage page was empty. The company build now writes its billing rows from the company's own history, plus Calling Credits wallets and included texts. **What the build writes** (347 rows)
+
+<span class="release-meta">[dialpad/design#618](https://github.com/dialpad/design/pull/618) · 28 December 2026</span>
+
+---
+
 <!-- beacon-change:836185a84fbf694850dd9ca7e01f1eb600269a69 -->
 
 **Move billing rows and screens to the spec's BillingTransaction shape**
@@ -68,6 +78,8 @@ Beacon's billing rows and billing screens used their own field names, so they di
 
 ---
 
+:::details View older updates
+
 <!-- beacon-change:cdcf0d1ed0b1c55b4f03014e821fe9527555f785 -->
 
 **Perf(beacon): NO-JIRA send and delete a channel-wide mention without a long wait**
@@ -77,8 +89,6 @@ When you write @channel, Beacon saves a few records for every member: their noti
 <span class="release-meta">[dialpad/design#609](https://github.com/dialpad/design/pull/609) · 26 December 2026</span>
 
 ---
-
-:::details View older updates
 
 <!-- beacon-change:32abb8d28ca68051c5df3c46cc8e227f8b3a5289 -->
 
