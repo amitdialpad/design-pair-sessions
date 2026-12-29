@@ -8,6 +8,44 @@ Auto-synced from Beacon changes merged into [`apps/beacon` in the `dialpad/desig
 
 <!-- BEACON_RELEASES_START -->
 
+<!-- beacon-change:1c1ee29b88b06bbc1676f379f3538872375a50cd -->
+
+**Keep one call bar across contacts and align the Salesforce Sidebar**
+
+Use Beacon’s existing call bar for eligible direct calls in the Salesforce handoff experiment. The sample contact controls the renewal data and label. Calls to coworkers use their own identity and retain the same bar in Dialpad Everywhere.
+
+<span class="release-meta">[dialpad/design#624](https://github.com/dialpad/design/pull/624) · 29 December 2026</span>
+
+---
+
+<!-- beacon-change:2f326ee0b5cad69508aa4f502a946cc14a32b76f -->
+
+**Start the billing office filter on an office admin's own office**
+
+On Credits &amp; Usage in Beacon:
+
+<span class="release-meta">[dialpad/design#623](https://github.com/dialpad/design/pull/623) · 29 December 2026</span>
+
+---
+
+<!-- beacon-change:01fdd2c9659b296fdff69a57b43a06254d3817a2 -->
+
+**Restore contact calling, the sample handoff and Sidebar resizing**
+
+<span class="release-meta">[dialpad/design#622](https://github.com/dialpad/design/pull/622) · 29 December 2026</span>
+
+---
+
+<!-- beacon-change:ff8a50c4d84b27cdc74beeae930cb9235640ce32 -->
+
+**Keep Ada and Salesforce together during a call**
+
+An agent taking over from Ada needs the caller’s request while recording the next step in Salesforce. Switching windows or resizing the conversation can hide that context. This Beacon experiment keeps the same activity open across the Sidebar and Dialpad Everywhere.
+
+<span class="release-meta">[dialpad/design#620](https://github.com/dialpad/design/pull/620) · 29 December 2026</span>
+
+---
+
 <!-- beacon-change:7c104afa34de6746febbe5eb8079d254917c8b7a -->
 
 **Bill Tidewater usage and give its offices credits**
@@ -44,6 +82,8 @@ Beacon's billing rows and billing screens used their own field names, so they di
 
 ---
 
+:::details View older updates
+
 <!-- beacon-change:466a7baaf42b527a9ddf6c2f217840954eb0a9c8 -->
 
 **Perf(beacon): NO-JIRA find unread mentions without reading everyone's**
@@ -77,8 +117,6 @@ Beacon's billing rows and billing screens used their own field names, so they di
 <span class="release-meta">[dialpad/design#610](https://github.com/dialpad/design/pull/610) · 26 December 2026</span>
 
 ---
-
-:::details View older updates
 
 <!-- beacon-change:cdcf0d1ed0b1c55b4f03014e821fe9527555f785 -->
 
