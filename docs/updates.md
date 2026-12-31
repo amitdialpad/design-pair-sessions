@@ -8,6 +8,26 @@ Auto-synced from Beacon changes merged into [`apps/beacon` in the `dialpad/desig
 
 <!-- BEACON_RELEASES_START -->
 
+<!-- beacon-change:e9516fb46b60e425aa52dd54b7e797f122269612 -->
+
+**Match Salesforce record and activity flows across Sidebar and Dialpad Everywhere**
+
+Agents can search, rematch and create records in dialogs, see related records and keep an activity draft when moving between the Sidebar and Dialpad Everywhere. Canceling an edit restores the saved notes and dispositions. Returning through Recents preserves the selected sample match for the same call. The compact task form keeps the contact in view. The wider layout uses two columns. Activity titles open inside Salesforce. Ada opens from the Sidebar, with Side by side available when both panels fit.
+
+<span class="release-meta">[dialpad/design#625](https://github.com/dialpad/design/pull/625) · 30 December 2026</span>
+
+---
+
+<!-- beacon-change:f873973f3806c29c4a7659ed522c5edbac90dcf4 -->
+
+**Migrate the refreshed AI Receptionist setup into Beacon, core flow**
+
+**Layer 1 of 2.** #323 grew to 350 files, past what CodeRabbit will review, so it is split in two. This PR is the core: the wizard, publish modal, receptionist pages, archive, duplicate and rename. The appointments, knowledge, lead capture and history skills are held back: the wizard offers only Transfer calls, and their pages say "not available yet". They arrive in the second PR, which targets this branch. The second PR is #400. Beacon's AI Receptionist setup was still the old creation wizard, while Overlord had moved to a refreshed flow with scanning, per-skill setup and a go-live step. Beacon could not show the new experience, so design and product could not review or demo it.
+
+<span class="release-meta">[dialpad/design#399](https://github.com/dialpad/design/pull/399) · 30 December 2026</span>
+
+---
+
 <!-- beacon-change:1c1ee29b88b06bbc1676f379f3538872375a50cd -->
 
 **Keep one call bar across contacts and align the Salesforce Sidebar**
@@ -66,6 +86,8 @@ Beacon's billing rows and billing screens used their own field names, so they di
 
 ---
 
+:::details View older updates
+
 <!-- beacon-change:304ea68a3fe1b470ab246550a9fa668c5fa1263d -->
 
 **Perf(beacon): NO-JIRA refresh the unread state of many threads in one pass**
@@ -81,8 +103,6 @@ Beacon's billing rows and billing screens used their own field names, so they di
 <span class="release-meta">[dialpad/design#616](https://github.com/dialpad/design/pull/616) · 27 December 2026</span>
 
 ---
-
-:::details View older updates
 
 <!-- beacon-change:466a7baaf42b527a9ddf6c2f217840954eb0a9c8 -->
 
